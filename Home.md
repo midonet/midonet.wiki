@@ -4,13 +4,13 @@ MidoNet is an open-source network virtualization platform for Infrastructure-as-
 
 Some of the benefits that come from using MidoNet in your IaaS cloud are:
 
-* the ability to scale IaaS networking into the thousands of compute hosts
+*     the ability to scale IaaS networking into the thousands of compute hosts
 *     the ability to offer L2 isolation which is not bounded by the VLAN limitation (4096 unique VLANs)
 *     making your entire IaaS networking layer completely distributed and fault-tolerant 
 
 ## Feature list
 
-    * Fully virtualized Layer 2 through 4 networking
+*     Fully virtualized Layer 2 through 4 networking
 *     VLAN-less VLANs – Virtual L2 distributed isolation and switching with virtually none of the limitations of conventional VLANs
 *     VXLAN support: VXLAN tunnel zones and VXLAN L2 Gateway
 *     Fully distributed architecture with no single points of failure
@@ -61,9 +61,9 @@ For more info about the MidoNet project, including governance, licensing, archit
 
 The MidoNet documentation contains Quick Start and Operations Guides, Reference Architecture, API docs, and more:
 
-    MidoNet Documentation
+    [MidoNet Documentation](http://docs.midonet.org)
 
-    MidoNet API Reference 
+    [MidoNet API Reference](http://docs.midonet.org/docs/rest-api/2015.06/content/index.html) 
 
 ## Developer resources
 
