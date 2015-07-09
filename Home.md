@@ -63,14 +63,12 @@ The MidoNet documentation contains Quick Start and Operations Guides, Reference 
 
 * [MidoNet Documentation](http://docs.midonet.org)
 
-* [MidoNet API Reference](http://docs.midonet.org/docs/rest-api/2015.06/content/index.html) 
+* [MidoNet API Reference](http://docs.midonet.org/docs/latest/rest-api/) 
 
 ## Developer resources
 
-* How to contribute
-
-* Mailing lists and IRC
-
-* Source code / Git
-
-* Submit a bug report
+== Developer resources ==
+ * How to contribute
+ * Mailing lists and IRC
+ * [Source code / Git](https://github.com/midokura/midonet)
+ * [Submit a bug report](https://github.com/midokura/midonet/issues)
