@@ -32,8 +32,8 @@ Like other L2-L4 network functions provided in previous releases, each MidoNet A
 
 MidoNet uses static NAT to implement floating IP addresses. MidoNet implements floating IP addresses in a two-stage process:
 
-    Bring traffic to a floating IP address (that is, bring traffic from an external network to a tenant router).
-    Perform network address translation from the external network's public IP address to a private IP address and in the reverse direction. 
+* Bring traffic to a floating IP address (that is, bring traffic from an external network to a tenant router).
+* Perform network address translation from the external network's public IP address to a private IP address and in the reverse direction. 
 
 ## Resource protection among Virtual Ports
 
@@ -51,7 +51,7 @@ MidoNet is capable of fully decentralized stateful NAT and stateful FW. Connecti
 
 ## Development status
 
-    The latest release (v2015.03) is considered stable and ready for deployment. 
+*     The latest release (v2015.03) is considered stable and ready for deployment. 
 
 ## MidoNet Project info
 
@@ -61,16 +61,16 @@ For more info about the MidoNet project, including governance, licensing, archit
 
 The MidoNet documentation contains Quick Start and Operations Guides, Reference Architecture, API docs, and more:
 
-    [MidoNet Documentation](http://docs.midonet.org)
+*   [MidoNet Documentation](http://docs.midonet.org)
 
-    [MidoNet API Reference](http://docs.midonet.org/docs/rest-api/2015.06/content/index.html) 
+*     [MidoNet API Reference](http://docs.midonet.org/docs/rest-api/2015.06/content/index.html) 
 
 ## Developer resources
 
-    How to contribute
+*     How to contribute
 
-    Mailing lists and IRC
+*     Mailing lists and IRC
 
-    Source code / Git
+*     Source code / Git
 
-    Submit a bug report
+*     Submit a bug report
