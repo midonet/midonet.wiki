@@ -67,7 +67,6 @@ The MidoNet documentation contains Quick Start and Operations Guides, Reference 
 
 ## Developer resources
 
-== Developer resources ==
  * How to contribute
  * Mailing lists and IRC
  * [Source code / Git](https://github.com/midokura/midonet)
