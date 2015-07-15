@@ -1,5 +1,3 @@
-# The MidoNet Blog Usage Guidelines
-
 [The MidoNet Blog](http://blog.midonet.org/) is part of our more formal or official channels to communicate with the outside world. As such, we follow some guidelines to keep it focused and relevant to even casual readers.
 
 Following, we have three sections about posting on The MidoNet Blog. The first covers the strict rules, that applies to all posts. Afterwards, we'll cover what kind of posts are welcome on the blog. Lastly, we'll show some examples of posts that do not belong on this blog but are welcome on PlanetMidoNet.
