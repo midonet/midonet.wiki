@@ -37,7 +37,7 @@ First time contributors will need to create an account on the  [MidoNet Gerrit](
 * upload your ''public'' SSH key
 * you will have access to view, comment on, vote +1/0/-1, and propose commits; access to cast +2/-2 votes on commits requires administrative intervention
 * install `git-review`
-* in your local checkout, add a "gerrit" remote:  `git remote add gerrit ssh://_<username>_@review.gerrithub.io:29418/midonet.git`
+* in your local checkout, add a "gerrit" remote:  `git remote add gerrit ssh://`_`<username>`_`@review.gerrithub.io:29418/midonet.git`
 
 When you have a commit you're ready to propose for review, run  `git review` ''`<branch>`'' (''<branch>'' will usually be '''master'''). This will upload your commit to Gerrit, making it available to reviewers. If the code review leads you to modify your proposed commit, you can make the changes locally and run `git commit --amend` (preserving the `Change-Id` tag) and then `git-review` will update the proposal instead of creating a new one.
 
