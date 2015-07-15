@@ -1,4 +1,3 @@
-# Contributing to MidoNet
 There are many ways to contribute to MidoNet including
 
  * Working on documentation
