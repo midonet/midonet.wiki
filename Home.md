@@ -51,7 +51,7 @@ MidoNet is capable of fully decentralized stateful NAT and stateful FW. Connecti
 
 ## Development status
 
-*     The latest release (v2015.03) is considered stable and ready for deployment. 
+*     The latest release (v2015.06) is considered stable and ready for deployment. 
 
 ## MidoNet Project info
 
