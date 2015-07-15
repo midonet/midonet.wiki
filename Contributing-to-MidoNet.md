@@ -49,7 +49,7 @@ Note we do not accept merge commits.  If you have merges in your development bra
 
 
 ## Master and Release Branches
-Details on the branches and the workflow associated to the releases are available in this [[Release Workflow|page]].
+Details on the branches and the workflow associated to the releases are available in this [[Release Workflow|Release-Workflow]].
 
 
 ## Reviewing Code
@@ -58,10 +58,10 @@ A good way to familiarize yourself with !MidoNet code is to review the submitted
 
 ## Helping with Documentation
 You are welcome to contribute to the MidoNet documentation, by either opening a ticket or personally editing the sources. The documentation repository is publicly available on GitHub. The documentation is written in AsciiDoc format, which is similar to wiki markdown, so it is user friendly and easy to edit (see
-[http://en.wikipedia.org/wiki/AsciiDoc] for more information).
+http://en.wikipedia.org/wiki/AsciiDoc for more information).
 
 Similar to MidoNet code, to contribute to documentation you must sign the MidoNet Contributor License Agreement (CLA).
 
 
 ## Community interaction guidelines
-See CodeOfConduct.
+See our [Code of Conduct|Code-of-Conduct].
