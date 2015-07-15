@@ -14,9 +14,11 @@ This Code of Conduct presents a summary of the shared values and “common sense
 * Be pragmatic
 * Support others in the community
 * Get support from others in the community
+
 Our community is made up of several groups of individuals and organizations which can roughly be divided into two groups:
 * Contributors, or those who add value to the project through improving MidoNet software and its services
 * Users, or those who add value to the project through their support as consumers of MidoNet software
+
 This Code of Conduct reflects the agreed standards of behavior for members of the MidoNet community, in any forum, mailing list, wiki, web site, Slack or IRC channel, public meeting or private correspondence within the context of the MidoNet team and its services. The community acts according to the standards written down in this Code of Conduct and will defend these standards for the benefit of the community. Leaders of any group, such as moderators of mailing lists, Slack or IRC channels, forums, etc., will exercise the right to suspend access to any person who persistently breaks our shared Code of Conduct.
 
 ## Be considerate
