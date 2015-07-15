@@ -7,7 +7,7 @@ All posts to the MidoNet Blog:
  * Must be directly related to MidoNet (as the open source project or its software). This includes MidoNet plugins in other software (e.g. OpenStack).
  * Must upload - **not hotlink** - pictures. All pictures need to be uploaded in JPEG, PNG or GIF formats.
  * Must only contain publicly accessible links and downloads must come in open formats.
- * Must follow our [[Code Of Conduct|Code-of-Conduct]].
+ * Must follow our [[Code Of Conduct]].
 
 Furthermore, you're advised to select fitting tags for your post. Note that while all posts on The MidoNet Blog also go to [Planet MidoNet](http://planet.midonet.org/), only those tagged ''OpenStack'' also go to [Planet OpenStack](http://planet.openstack.org/). Do make use of this tag if it fits your post (i.e. it's relevant to OpenStack) but don't misuse it.
 
