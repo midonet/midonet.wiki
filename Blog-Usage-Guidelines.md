@@ -7,7 +7,7 @@ Following, we have three sections about posting on The MidoNet Blog. The first c
 ## Rules
 All posts to the MidoNet Blog:
  * Must be directly related to MidoNet (as the open source project or its software). This includes MidoNet plugins in other software (e.g. OpenStack).
- * Must upload - '''not hotlink''' - pictures. All pictures need to be uploaded in JPEG, PNG or GIF formats.
+ * Must upload - **not hotlink** - pictures. All pictures need to be uploaded in JPEG, PNG or GIF formats.
  * Must only contain publicly accessible links and downloads must come in open formats.
  * Must follow our [[Code Of Conduct|Code-of-Conduct]].
 
