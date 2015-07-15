@@ -132,10 +132,10 @@ That will push the tag on GitHub and the 'egg' file in `pypi`. Note that we don'
 
 Major release version is the one that give us more work to do. We have to:
 
-* [[#Create the tag]]
-* [[#Create the `release/xxx` branch]]
-* [[#Create the `stable/xxx` branch]]
-* [[#Update the master branch to new release]]
+* [[Create the tag|Branching-Model#create-the-tag]]
+* [[Create the `release/xxx` branch|Branching-Model#create-the-releasexxx-branch]]
+* [[Create the `stable/xxx` branch|Branching-Model#create-the-stablexxx-branch]]
+* [[Update the master branch to new release|Branching-Model#update-the-master-branch-to-new-release]]
 
 ##### Create the tag
 
@@ -364,4 +364,4 @@ Let's say **Neutron** last version is `2015.1.3` and **networking-midonet** last
 
 2. Release a new branch?
 
-  Consider if it is needed to release a new branch (Generally yes). If so, follow the steps on [[#Release candidate of bugfix version]]
+  Consider if it is needed to release a new branch (Generally yes). If so, follow the steps on [[Release candidate of bugfix version|Branching-Model#release-candidate-of-bugfix-version]]
