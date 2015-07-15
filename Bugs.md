@@ -79,7 +79,7 @@ Browse through the JIRA issues and select any that does not have anyone assigned
 
 Bugs that are relatively fast and easy to fix can be found under the label [low hanging fruit](https://midonet.atlassian.net/browse/MNA-15?jql=labels%20%3D%20low-hanging-fruit).
 
-Follow the [[development guideline|Coding Workflow]] to submit the fix.  Make sure to mention the JIRA ticket ID in the commit message so that the commit appears in the JIRA ticket.
+Follow the [[Developer's Guide]] to submit the fix.  Make sure to mention the JIRA ticket ID in the commit message so that the commit appears in the JIRA ticket.
 
 For example:
 
