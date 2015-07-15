@@ -3,7 +3,7 @@ _Definition: A [planet](http://www.planetplanet.org/) is an awesome "river of ne
 [Planet MidoNet](http://planet.midonet.org/) brings the thoughts of operators, developers and other contributors together in one place by aggregating their blogs.
 
 ## Adding your blog
-Adding your blog requires quite a few quite simple steps. We'll explain and reproduce the exact steps below. However, we assume you already got a GitHub and GerritHub account with your SSH key added. Remember your GitHub and GerritHub usernames, as you'll need them later on. Furthermore, we'll also expect you already installed git review. All of this is outlined in the [[Developer's Guide|Developer's-Guide]].
+Adding your blog requires quite a few quite simple steps. We'll explain and reproduce the exact steps below. However, we assume you already got a GitHub and GerritHub account with your SSH key added. Remember your GitHub and GerritHub usernames, as you'll need them later on. Furthermore, we'll also expect you already installed git review. All of this is outlined in the [[Developer's Guide]].
 
 Before actually adding your blog, we'll first discuss the two or three tings you'll need when adding your blog to Planet MidoNet:
 1 Your blog's feed URL
