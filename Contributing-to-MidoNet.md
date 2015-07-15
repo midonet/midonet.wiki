@@ -34,7 +34,7 @@ Whether you are fixing a bug or implementing a new feature, read the developer's
 First time contributors will need to create an account on the  [MidoNet Gerrit](https://review.gerrithub.io/#/admin/projects/?filter=midonet)
 
 * use the same username you have on GitHub
-* upload your ''public'' SSH key
+* upload your _public_ SSH key
 * you will have access to view, comment on, vote +1/0/-1, and propose commits; access to cast +2/-2 votes on commits requires administrative intervention
 * install `git-review`
 * in your local checkout, add a "gerrit" remote:  `git remote add gerrit ssh://<username>@review.gerrithub.io:29418/midonet.git`
