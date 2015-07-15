@@ -24,7 +24,7 @@ One way to contribute is to find and report bugs in MidoNet.  Another is to fix 
 
 ## Proposing a Feature
 
-If you want to propose a new feature in !MidoNet, follow the steps described in feature proposal guideline.
+If you want to propose a new feature in MidoNet, follow the steps described in feature proposal guideline.
 
 ## Contributing Code
 Whether you are fixing a bug or implementing a new feature, read the developer's guide to learn about how to submit a code change.
@@ -33,11 +33,11 @@ Whether you are fixing a bug or implementing a new feature, read the developer's
 ## Code approval process
 First time contributors will need to create an account on the  [MidoNet Gerrit](https://review.gerrithub.io/#/admin/projects/?filter=midonet)
 
- * use the same username you have on GitHub
- * upload your ''public'' SSH key
- * you will have access to view, comment on, vote +1/0/-1, and propose commits; access to cast +2/-2 votes on commits requires administrative intervention
- * install `git-review`
- * in your local checkout, add a "gerrit" remote:  `git remote add gerrit ssh://`''`<username>`''`@review.gerrithub.io:29418/midonet.git`
+* use the same username you have on GitHub
+* upload your ''public'' SSH key
+* you will have access to view, comment on, vote +1/0/-1, and propose commits; access to cast +2/-2 votes on commits requires administrative intervention
+* install `git-review`
+* in your local checkout, add a "gerrit" remote:  `git remote add gerrit ssh://`''`<username>`''`@review.gerrithub.io:29418/midonet.git`
 
 When you have a commit you're ready to propose for review, run  `git review` ''`<branch>`'' (''<branch>'' will usually be '''master'''). This will upload your commit to Gerrit, making it available to reviewers. If the code review leads you to modify your proposed commit, you can make the changes locally and run `git commit --amend` (preserving the `Change-Id` tag) and then `git-review` will update the proposal instead of creating a new one.
 
