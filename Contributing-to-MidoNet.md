@@ -16,7 +16,7 @@ We welcome anyone who is interested in making MidoNet the de facto open network 
 Before contributing code or documentation to MidoNet, you must sign the [MidoNet Contributor License Agreement (CLA)](https://rightsignature.com/forms/Midokura-Contribu-70cd64/token/8ad6e7b19d8). You must complete this form even if you are contributing on behalf of a company.
 
 ## Mailing Lists and Chat (Slack)
-Mailing lists and IRC|Mailing lists and Slack chat channels are good ways to ask questions about MidoNet and to get to know others in the community.
+[[Mailing lists and Slack chat channels|Communication]] are good ways to ask questions about MidoNet and to get to know others in the community.
 
 ## Reporting or Fixing a Bug
 
