@@ -10,7 +10,7 @@ There are many ways to contribute to MidoNet including
 
 We welcome anyone who is interested in making MidoNet the de facto open network virtualization platform for Infrastructure-as-a-Service clouds.
 
-{{attachment:MidoNetParticipation.png|MidoNet Participation|width="600"}}
+![MidoNet Participation](https://raw.githubusercontent.com/wiki/midonet/midonet/images/MidoNetParticipation.png)
 
 ## Contributor License Agreement
 Before contributing code or documentation to MidoNet, you must sign the [MidoNet Contributor License Agreement (CLA)](https://rightsignature.com/forms/Midokura-Contribu-70cd64/token/8ad6e7b19d8). You must complete this form even if you are contributing on behalf of a company.
