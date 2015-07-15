@@ -63,4 +63,4 @@ Similar to MidoNet code, to contribute to documentation you must sign the MidoNe
 
 
 ## Community interaction guidelines
-See our [[Code of Conduct|Code-of-Conduct]].
+See our [[Code of Conduct]].
