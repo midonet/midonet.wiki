@@ -1,5 +1,3 @@
-# Communication
-
 ## Mailing Lists and Slack Chat
 
 ### General
