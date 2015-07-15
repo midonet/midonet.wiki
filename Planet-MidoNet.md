@@ -1,4 +1,3 @@
-# Planet MidoNet
 _Definition: A [planet](http://www.planetplanet.org/) is an awesome "river of news" feed reader. It downloads news feeds published by web sites and aggregates their content together into a single combined feed, latest news first._
 
 [Planet MidoNet](http://planet.midonet.org/) brings the thoughts of operators, developers and other contributors together in one place by aggregating their blogs.
