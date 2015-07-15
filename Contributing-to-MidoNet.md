@@ -39,7 +39,7 @@ First time contributors will need to create an account on the  [MidoNet Gerrit](
 * install `git-review`
 * in your local checkout, add a "gerrit" remote:  `git remote add gerrit ssh://<username>@review.gerrithub.io:29418/midonet.git`
 
-When you have a commit you're ready to propose for review, run  `git review` ''`<branch>`'' (''<branch>'' will usually be '''master'''). This will upload your commit to Gerrit, making it available to reviewers. If the code review leads you to modify your proposed commit, you can make the changes locally and run `git commit --amend` (preserving the `Change-Id` tag) and then `git-review` will update the proposal instead of creating a new one.
+When you have a commit you're ready to propose for review, run  `git review` ''`<branch>`'' (''\<branch\>'' will usually be '''master'''). This will upload your commit to Gerrit, making it available to reviewers. If the code review leads you to modify your proposed commit, you can make the changes locally and run `git commit --amend` (preserving the `Change-Id` tag) and then `git-review` will update the proposal instead of creating a new one.
 
 Once your commit proposal has received 2 "+2" votes and no "-2" votes in at least 72 hours, it can be submitted to GitHub.  The intention is to give Committer-level devs the power to approve (+2) or veto (-2) changes, while Contributor-level devs can make their opinions known with non-binding +1 or -1 votes.
 
@@ -53,7 +53,7 @@ Details on the branches and the workflow associated to the releases are availabl
 
 
 ## Reviewing Code
-A good way to familiarize yourself with !MidoNet code is to review the submitted changes.  The code review process is explained in the developer's guide.
+A good way to familiarize yourself with MidoNet code is to review the submitted changes.  The code review process is explained in the developer's guide.
 
 
 ## Helping with Documentation
