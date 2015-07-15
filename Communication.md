@@ -1,3 +1,5 @@
+Below, we detail how we communicate in our project. Please, make also sure to read the [[Code of Conduct]] that we ask everyone to follow when communicating or otherwise dealing with others.
+
 ## Mailing Lists and Slack Chat
 
 ### General
