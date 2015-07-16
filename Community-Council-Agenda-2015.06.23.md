@@ -8,7 +8,7 @@
 Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 
 * Roll Call: who's here?
-* Status of [[Action Items|Community Council Summary 20150616#action-items]] from last meeting.
+* Status of [[Action Items|Community Council Summary 2015.06.16#action-items]] from last meeting.
 * Add more agenda items here (or where you see fit)
 * End: Open Floor
 
