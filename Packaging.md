@@ -17,21 +17,21 @@ There are four different types of packages created publicly available (Sample pa
 ## MidoNet Agent midolman
 | Type of releases      | RPM                                                             | deb                                            |
 |:----------------------|:----------------------------------------------------------------|:-----------------------------------------------|
-| Build # (unpublished) | midolman-YYYY.MM-0.0.<timestamp>.<git SHA>[.el6|el7].noarch.rpm | midolman_YYYY.MM~<timestamp>.<git SHA>_all.deb |
-| Unstable              | midolman-YYYY.MM-0.0.<timestamp>.<git SHA>[.el6|el7].noarch.rpm | midolman_YYYY.MM~<timestamp>.<git SHA>_all.deb |
-| Testing               | midolman-YYYY.MM-0.1.rc0[.el6|.el7].noarch.rpm                  | midolman_YYYY.MM~rc0_all.deb                   |
-| Stable                | midolman-YYYY.MM(.Z)-1.0[.el6|.el7].noarch.rpm                  | midolman_YYYY.MM(.Z)_all.deb                   |
-| Hotfix                | midolman-YYYY.MM(.Z)-1.0.hf1[.el6|.el7].noarch.rpm              | midolman_YYYY.MM(.Z).hf1_all.deb               |
+| Build # (unpublished) | midolman-YYYY.MM-0.0.<timestamp>.<git SHA>[.el6\|el7].noarch.rpm | midolman_YYYY.MM~<timestamp>.<git SHA>_all.deb |
+| Unstable              | midolman-YYYY.MM-0.0.<timestamp>.<git SHA>[.el6\|el7].noarch.rpm | midolman_YYYY.MM~<timestamp>.<git SHA>_all.deb |
+| Testing               | midolman-YYYY.MM-0.1.rc0[.el6\|.el7].noarch.rpm                  | midolman_YYYY.MM~rc0_all.deb                   |
+| Stable                | midolman-YYYY.MM(.Z)-1.0[.el6\|.el7].noarch.rpm                  | midolman_YYYY.MM(.Z)_all.deb                   |
+| Hotfix                | midolman-YYYY.MM(.Z)-1.0.hf1[.el6\|.el7].noarch.rpm              | midolman_YYYY.MM(.Z).hf1_all.deb               |
 
 
 ## MidoNet Agent midonet-api
 | Type of releases      | RPM                                                                | deb                                               |
 |:----------------------|:-------------------------------------------------------------------|:--------------------------------------------------|
-| Build # (unpublished) | midonet-api-YYYY.MM-0.0.<timestamp>.<git SHA>[.el6|el7].noarch.rpm | midonet-api_YYYY.MM~<timestamp>.<git SHA>_all.deb |
-| Unstable              | midonet-api-YYYY.MM-0.0-<timestamp>.<git SHA>[.el6|el7].noarch.rpm | midonet-api_YYYY.MM~<timestamp>.<git SHA>_all.deb |
-| Testing               | midonet-api-YYYY.MM-0.1.rc0[.el6|.el7].noarch.rpm                  | midonet-api_YYYY.MM~rc0_all.deb                   |
-| Stable                | midonet-api-YYYY.MM(.Z)-1.0[.el6|.el7].noarch.rpm                  | midonet-api_YYYY.MM(.Z)_all.deb                   |
-| Hotfix                | midonet-api-YYYY.MM(.Z)-1.0.hf1-[.el6|.el7].noarch.rpm             | midonet-api_YYYY.MM(.Z).hf1_all.deb               |
+| Build # (unpublished) | midonet-api-YYYY.MM-0.0.<timestamp>.<git SHA>[.el6\|el7].noarch.rpm | midonet-api_YYYY.MM~<timestamp>.<git SHA>_all.deb |
+| Unstable              | midonet-api-YYYY.MM-0.0-<timestamp>.<git SHA>[.el6\|el7].noarch.rpm | midonet-api_YYYY.MM~<timestamp>.<git SHA>_all.deb |
+| Testing               | midonet-api-YYYY.MM-0.1.rc0[.el6\|.el7].noarch.rpm                  | midonet-api_YYYY.MM~rc0_all.deb                   |
+| Stable                | midonet-api-YYYY.MM(.Z)-1.0[.el6\|.el7].noarch.rpm                  | midonet-api_YYYY.MM(.Z)_all.deb                   |
+| Hotfix                | midonet-api-YYYY.MM(.Z)-1.0.hf1-[.el6\|.el7].noarch.rpm             | midonet-api_YYYY.MM(.Z).hf1_all.deb               |
 
 
 ### How to Generate Packages
@@ -59,6 +59,7 @@ From the top of the source tree, run the following command to generate both rpm 
 * `./package.sh`
 
 For example, package files would look like the following:
+
 | Type of releases      | RPM                                                             | deb                                                        |
 |:----------------------|:----------------------------------------------------------------|:-----------------------------------------------------------|
 | Build # (unpublished) | python-midonetclient-YYYY.MM-0.<timestamp>.<git SHA>.noarch.rpm | python-midonetclient_YYYY.MM~<timestamp>.<git SHA>_all.deb |
