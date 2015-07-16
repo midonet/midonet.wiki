@@ -8,7 +8,7 @@
 Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 
 * Roll Call: who's here?
-* Status of [[Action Items|Community Council Summary 20150616#action-items]] from last meeting.
+* Status of [[Action Items|Community Council Summary 2015.06.16#action-items]] from last meeting.
 * Wiki migration revisited: MediaWiki vs Middleman vs GitHub Wikis, see also [this post](http://lists.midonet.org/pipermail/midonet/2015-June/000221.html) (Owner: Sandro Mathys)
 * Q&A system revisited: [Askbot](https://askbot.com/) vs [LampCMS](http://www.lampcms.com/) vs [OSQA](http://www.osqa.net/) vs [others](http://meta.stackexchange.com/questions/2267/stack-exchange-clones) (Owner: Sandro Mathys)
 * Log the meetings. Doing manually is a pain in the ass (Owner: Jaume Devesa)
