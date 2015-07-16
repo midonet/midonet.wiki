@@ -11,7 +11,7 @@ Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 * Status of [[Action Items|Community Council Summary 20150707#action-items]] from last meeting.
 * MidoNet 2015.06 [[released|MidoNet-2015.06-Release-Notes]] (Owner: Sandro Mathys)
 * OpenStack Summit CFP Reminder (Owner: Sandro Mathys)
-* BlogUsageGuidelines (Owner: Sandro Mathys)
+* [[MidoNet Blog Usage Guidelines]] (Owner: Sandro Mathys)
 * Lazy Consensus decision making (Owner: Sandro Mathys)
    * Example from Fedora Project: _Many of our decisions can be made through "lazy consensus". Under this model, an intended action is announced on the mailing list, discussed, and if there is no controversy or dissenting views with a few days, simply done._
 * Add more agenda items here (or where you see fit)
