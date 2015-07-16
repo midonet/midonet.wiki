@@ -1,5 +1,5 @@
 * When: Tuesdays, alternating between 0700 and 0300 UTC, duration 60 minutes
-* Where: [#meetings on Slack](https://midonet.slack.com/messages/meetings/)
+* Where: [[#meetings on Slack|Communication#mailing-lists-and-slack-chat]]
 * Who: Everyone interested in MidoNet integration with other systems such as OpenStack and Docker.
 
 ## Agenda for the Next Meeting
