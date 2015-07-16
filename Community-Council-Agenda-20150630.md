@@ -2,7 +2,7 @@
 * When: Tuesday, 30 June 2015 at 09:00 UTC (11:00 CEST, 18:00 JST), duration: 60 minutes
 * Where: [[#meetings on Slack|Communication#mailing-lists-and-slack-chat]]
 * Who: Everyone interested in fostering the MidoNet community
-* For more details, see Community Council Meetings
+* For more details, see [[Community Council Meetings]]
 
 ## Agenda
 Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
