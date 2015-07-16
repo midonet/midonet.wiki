@@ -1,11 +1,12 @@
 ## Versions
-| Series          | Status                                                 | Releases                                   | Date            |
-|:----------------|:-------------------------------------------------------|:-------------------------------------------|:----------------|
-| version 2014.11 |                                                        | [[Released|MidoNet-2014.11-Release-Notes]] | Dec 17, 2014    |
-| version 2015.01 |                                                        | [[Released|MidoNet-2015.01-Release-Notes]] | Feb 5, 2015     |
-| version 2015.03 |                                                        | [[Released|MidoNet-2015.03-Release-Notes]] | Apr 29, 2015    |
-| version 2015.06 | Current stable release                                 | [[Released|MidoNet-2015.06-Release-Notes]] | July 10, 2015   |
-| version 2015.09 | [[Under development|MidoNet-2015.09-Release-Schedule]] | Due                                        | September, 2015 |
+| Series            | Status                                                 | Releases                                     | Date            |
+|:------------------|:-------------------------------------------------------|:---------------------------------------------|:----------------|
+| version 2014.11   |                                                        | [[Released|MidoNet-2014.11-Release-Notes]]   | Dec 17, 2014    |
+| version 2015.01   |                                                        | [[Released|MidoNet-2015.01-Release-Notes]]   | Feb 5, 2015     |
+| version 2015.03   |                                                        | [[Released|MidoNet-2015.03-Release-Notes]]   | Apr 29, 2015    |
+| version 2015.06   |                                                        | [[Released|MidoNet-2015.06-Release-Notes]]   | July 10, 2015   |
+| version 2015.06.1 | Current stable release                                 | [[Released|MidoNet-2015.06.1-Release-Notes]] | July 15, 2015   |
+| version 2015.09   | [[Under development|MidoNet-2015.09-Release-Schedule]] | Due                                          | September, 2015 |
 
 ## Overall backlog
 The overall backlog of Enhancement and New features for MidoNet is available [here](https://midonet.atlassian.net/issues/?filter=10000).
