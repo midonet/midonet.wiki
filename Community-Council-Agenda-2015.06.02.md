@@ -8,7 +8,7 @@
 Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 
 * Roll Call: who's here?
-* Status of [[Action Items|Community Council Summary 20150526#action-items]] from last meeting.
+* Status of [[Action Items|Community Council Summary 2015.05.26#action-items]] from last meeting.
 * Ask using StackOverflow vs dedicated Askbot (Owner: adjohn)
 * [[Code of Conduct]]: Which to adopt ([KDE](https://www.kde.org/code-of-conduct/) vs [Twitter](https://engineering.twitter.com/opensource/code-of-conduct)) (Owner: SandroMathys)
 * MoinMoin vs MediaWiki vs Middleman (Owner: SandroMathys)
