@@ -11,6 +11,7 @@ Tuesday (7/14/2015) at 0700 UTC
 * Tap-as-a-Service
 * Distributed metadata service
 
-## Previous Meeting Logs
-
-* TODO
+## Previous Meetings' Logs
+* [[2015-07-14|Integration-Log-20150714]]
+* [[2015-06-30|Integration-Log-20150630]]
+* [[2015-06-16|Integration-Log-20150616]]
