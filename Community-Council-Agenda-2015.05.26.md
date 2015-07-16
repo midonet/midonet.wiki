@@ -8,7 +8,7 @@
 Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 
 * Roll Call: who's here?
-* Status of [[Action Items|Community Council Summary 20150512#action-items]] from last meeting.
+* Status of [[Action Items|Community Council Summary 2015.05.12#action-items]] from last meeting.
 * How to track work items / initiatives? How about a new project in [Jira](http://bugs.midonet.org)? (Owner: SandroMathys)
   * ...and meeting agenda items, too? (Owner: SandroMathys)
 * Ask using StackOverflow vs dedicated Askbot (Owner: adjohn)
