@@ -1,3 +1,5 @@
+**All our regular meetings happen in [[#meetings on Slack|Communication#mailing-lists-and-slack-chat]].**
+
 ## Community Council
 [[Community Council Meetings]] are about our general community (fostering) efforts, and open for everyone to participate.
 
