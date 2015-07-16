@@ -8,7 +8,7 @@
 Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 
 * Roll Call: who's here?
-* Status of [[Action Items|Community Council Summary 20150602#action-items]] from last meeting.
+* Status of [[Action Items|Community Council Summary 2015.06.02#action-items]] from last meeting.
 * Final approval of [[Code of Conduct]] (Owner: Sandro Mathys)
 * All-in-One status (review)
 * Ask using StackOverflow vs dedicated Askbot (Owner: adjohn)
