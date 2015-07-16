@@ -1,5 +1,5 @@
 * When: Tuesdays, alternating between 0700 and 1500 UTC, duration 60 minutes
-* Where: [#meetings on Slack](https://midonet.slack.com/messages/meetings/)
+* Where: [[#meetings on Slack|Communication#mailing-lists-and-slack-chat]]
 * Who: Everyone interested in MidoNet Deployment Tools: Puppet, JuJu, Ansible, Fuel.
 
 ## Agenda for the Next Meeting
