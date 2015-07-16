@@ -8,7 +8,7 @@
 Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 
 * Roll Call: who's here?
-* Status of [[Action Items|Community Council Summary 20150707#action-items]] from last meeting.
+* Status of [[Action Items|Community Council Summary 2015.07.07#action-items]] from last meeting.
 * MidoNet 2015.06 [[released|MidoNet-2015.06-Release-Notes]] (Owner: Sandro Mathys)
 * OpenStack Summit CFP Reminder (Owner: Sandro Mathys)
 * [[MidoNet Blog Usage Guidelines]] (Owner: Sandro Mathys)
