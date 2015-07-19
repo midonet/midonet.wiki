@@ -35,7 +35,7 @@ When implementing a blueprint, mention the blueprint in the commit message as fo
 
 ## Contributing Code
 
-Read the OpenStack's [development workflow] (http://docs.openstack.org/infra/manual/developers.html#development-workflow) as the guideline.  
+Following the instructions in the OpenStack's [development workflow] (http://docs.openstack.org/infra/manual/developers.html#development-workflow).
 
 
 
