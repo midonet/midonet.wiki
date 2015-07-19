@@ -4,6 +4,7 @@
   * [[Bugs]]
   * [[Feature Proposal]]
   * [[Developer's Guide]]
+* [[Contributing to Neutron Plugin]]
 * [[Projects Overview]]
   * [[Release Schedule]]
   * [[Release Cycle]]
