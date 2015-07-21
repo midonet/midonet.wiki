@@ -9,8 +9,7 @@ Tuesday 21/7/2015 at 7:00 UTC (16:00 JST, 9:00 CEST, 00:00 PDT)
 * Puppet Modules
 * JuJu Ubuntu Reviews
 * Fuel Plugin
-* Ansible
-* Open Discussion
+* Open Floor
 
 ## Previous Meeting Logs
 
