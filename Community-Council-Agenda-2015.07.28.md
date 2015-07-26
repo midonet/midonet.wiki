@@ -10,9 +10,12 @@ Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
 * Roll Call: who's here?
 * Status of [[Action Items|Community Council Summary 2015.07.14#action-items]] from last meeting.
  * Wiki migration: done (Owner: Sandro Mathys)
+ * Documenting "lazy consensus decision marking" rule: draft proposed, see separate agenda item (Owner: Sandro Mathys)
 * Log the meetings. Doing manually is a pain in the ass (Owner: Jaume Devesa)
 * Moving to IRC (Owner: Jaume Devesa)
 * [Online Meetups](http://www.meetup.com/Online-MidoNet-Meetup/) (Owner: Sandro Mathys)
+* Draft: [[Governance]] (Owner: Sandro Mathys)
+ * featuring implementation of "lazy consensus decision marking" rule
 * Add more agenda items here (or where you see fit)
 * End: Open Floor
 
