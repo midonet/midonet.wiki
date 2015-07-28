@@ -35,7 +35,11 @@ When implementing a blueprint, mention the blueprint in the commit message as fo
 
 ## Contributing Code
 
-Following the instructions in OpenStack's [development workflow] (http://docs.openstack.org/infra/manual/developers.html#development-workflow).
+Follow the instructions in OpenStack's [development workflow] (http://docs.openstack.org/infra/manual/developers.html#development-workflow).
+
+# Git Repository
+The MidoNet Neutron Plugin code can be found here:
+https://github.com/openstack/networking-midonet/
 
 
 
