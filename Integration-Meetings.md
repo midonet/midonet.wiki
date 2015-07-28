@@ -4,8 +4,6 @@
 
 ## Agenda for the Next Meeting
 
-Tuesday (7/14/2015) at 0700 UTC
-
 * Kilo/Port Security
 * ML2/Liberty
 * Tap-as-a-Service
