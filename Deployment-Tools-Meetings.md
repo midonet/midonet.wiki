@@ -13,6 +13,7 @@ Tuesday 28/7/2015 at 15:00 UTC (00:00 JST, 17:00 CEST, 8:00 PDT)
 
 ## Previous Meeting Logs
 
+* [[2015.07.28|Deployment Tools Log 2015.07.28]]
 * [[2015.07.21|Deployment Tools Log 2015.07.21]]
 * [[2015.07.07|Deployment Tools Log 2015.07.07]]
 * [[2015.06.30|Deployment Tools Log 2015.06.30]]
