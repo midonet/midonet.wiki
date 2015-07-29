@@ -4,6 +4,9 @@
 * Who: Everyone interested in fostering the MidoNet community
 * For more details, see [[Community Council Meetings]]
 
+## Agenda
+Meeting Chair: SandroMathys ([red on Slack](https://midonet.slack.com/team/red))
+
 * Roll Call: who's here?
 * Status of [[Action Items|Community Council Summary 2015.07.28#action-items]] from last meeting.
 * Add more agenda items here (or where you see fit)
