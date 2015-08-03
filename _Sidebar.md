@@ -12,6 +12,7 @@
   * [[Gerrit Access Rights|Gerrit Access Rights Policies]]
   * [[Packaging]]
 * [[Communication]]
+* [[Governance]]
 * [[Meetings]]
   * [[Community Council|Community Council Meetings]]
   * [[Deployment Tools|Deployment Tools Meetings]]
