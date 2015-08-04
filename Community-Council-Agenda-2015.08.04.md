@@ -1,5 +1,5 @@
 ## General Information
-* When: Tuesday, 05 August 2015 at 16:00 UTC (9 AM PDT, 12 PM EDT, 18:00 CEST), duration: 60 minutes
+* When: Tuesday, 04 August 2015 at 16:00 UTC (9 AM PDT, 12 PM EDT, 18:00 CEST), duration: 60 minutes
 * Where: [[#meetings on Slack|Communication#mailing-lists-and-slack-chat]]
 * Who: Everyone interested in fostering the MidoNet community
 * For more details, see [[Community Council Meetings]]
