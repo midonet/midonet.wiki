@@ -12,7 +12,7 @@ All posts to the MidoNet Blog:
 Furthermore, you're advised to select fitting tags for your post. Note that while all posts on The MidoNet Blog also go to [Planet MidoNet](http://planet.midonet.org/), only those tagged ''OpenStack'' also go to [Planet OpenStack](http://planet.openstack.org/). Do make use of this tag if it fits your post (i.e. it's relevant to OpenStack) but don't misuse it.
 
 ## Topics for The MidoNet Blog
-The MidoNet Blog is the right place for the following kind of posts, if they are about MidoNet itself. While this list might not be conclusive, please discuss other ideas at a [[Community Council|Community-Council]] meeting or on the [general mailing list](http://lists.midonet.org/listinfo/midonet) before posting.
+The MidoNet Blog is the right place for the following kind of posts, if they are about MidoNet itself. While this list might not be conclusive, please discuss other ideas at the [[Community Council Meetings]] or on the [general mailing list](http://lists.midonet.org/listinfo/midonet) before posting.
 
 * Newsletters
 * General Announcements
