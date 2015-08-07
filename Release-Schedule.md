@@ -5,7 +5,8 @@
 | version 2015.01   |                                                        | [[Released|MidoNet-2015.01-Release-Notes]]   | Feb 5, 2015     |
 | version 2015.03   |                                                        | [[Released|MidoNet-2015.03-Release-Notes]]   | Apr 29, 2015    |
 | version 2015.06   |                                                        | [[Released|MidoNet-2015.06-Release-Notes]]   | July 10, 2015   |
-| version 2015.06.1 | Current stable release                                 | [[Released|MidoNet-2015.06.1-Release-Notes]] | July 15, 2015   |
+| version 2015.06.1 |                                 | [[Released|MidoNet-2015.06.1-Release-Notes]] | July 15, 2015   |
+| version 2015.06.2 | Current stable release                                 | [[Released|MidoNet-2015.06.2-Release-Notes]] | August 7, 2015   |
 | version 2015.09   | [[Under development|MidoNet-2015.09-Release-Schedule]] | Due                                          | September, 2015 |
 
 ## Overall backlog
