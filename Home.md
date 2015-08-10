@@ -8,6 +8,11 @@ Some of the benefits that come from using MidoNet in your IaaS cloud are:
 *     the ability to offer L2 isolation which is not bounded by the VLAN limitation (4096 unique VLANs)
 *     making your entire IaaS networking layer completely distributed and fault-tolerant 
 
+## Release
+The last release of MidoNet is **2015.06.2**.
+
+Check the [release notes](https://github.com/midonet/midonet/wiki/MidoNet-2015.06.2-Release-Notes) for this version and the [release schedule](https://github.com/midonet/midonet/wiki/Release-Schedule) for all past and future versions.
+
 ## Feature list
 
 *     Fully virtualized Layer 2 through 4 networking
