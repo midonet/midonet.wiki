@@ -169,6 +169,8 @@ The current project maintainers are defined by groups in Gerrithub:
 * Neutron Plugin: https://review.openstack.org/#/admin/groups/607,members
 * Midostack: https://review.gerrithub.io/#/admin/groups/103,members
 
+In networking-midonet, two +2 votes are required for a patch to be merged.
+
 ## Code Review Checklist
 
 General
