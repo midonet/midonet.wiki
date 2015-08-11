@@ -4,10 +4,11 @@
 
 ## Agenda for the Next Meeting
 
-* Kilo/Port Security
 * ML2/Liberty
+* Extraroute
 * Tap-as-a-Service
 * Distributed metadata service
+* FWaaS
 
 ## Previous Meetings' Logs
 * [[2015.07.28|Integration Log 2015.07.28]]
