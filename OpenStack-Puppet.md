@@ -61,7 +61,7 @@ Ignore the error.
 
 Do the same for `nsdb2` and `nsdb3`
 
-_**Cassandra won't run. Not because is bad configured, but because it needs more RAM. You can change it by modifying the `vb.memory` of the `nsdb*` vm's defined in the `Vagrantfile`. My machine has its RAM limitations and we can ignore this error by now cause Cassandra is not needed for all use cases.**_
+_**Cassandra won't run. Not because it is badly configured, but because it needs more RAM. You can change it by modifying the `vb.memory` of the `nsdb*` VMs defined in the `Vagrantfile`. My machine has its RAM limitations and we can ignore this error for now because Cassandra is not needed for all use cases.**_
 
 ## Controller
 
@@ -73,7 +73,7 @@ As before, create the VM:
     $ vagrant up controller
 ```
 
-It will ask to which interface you want to bridge the VM. This bridged interface will give you access to all the apis from your host machine. You need to resolve which is the bridged interface and then configure puppet master to give it to it.
+It will ask to which interface you want to bridge the VM. This bridged interface will give you access to all the APIs from your host machine. You need to resolve which is the bridged interface and then configure puppet master to give it to it.
 
 Log into the VM:
 
