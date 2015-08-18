@@ -4,11 +4,12 @@
 
 ## Agenda for the Next Meeting
 
-Tuesday 28/7/2015 at 15:00 UTC (00:00 JST, 17:00 CEST, 8:00 PDT)
+Tuesday 18/8/2015 at 7:00 UTC (16:00 JST, 9:00 CEST, 00:00 PDT)
 
 * Puppet Modules
 * JuJu Ubuntu Reviews
 * Fuel Plugin
+* RDO Manager
 * Open Floor
 
 ## Previous Meeting Logs
