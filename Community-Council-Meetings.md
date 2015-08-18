@@ -14,18 +14,20 @@ The community council currently meets **every Tuesday** in **[[#meetings on Slac
 The meetings are also scheduled in the [[meetings calendar|Meetings#calendar]].
 
 #### Upcoming Meetings and Agenda
-* #13 / 2015.08.11: [[Agenda|Community Council Agenda 2015.08.11]]
+* 2015.08.25 / #13: [[Agenda|Community Council Agenda 2015.08.25]]
 
 #### Past Meetings
-* #12 / 2015.08.04: [[Agenda|Community Council Agenda 2015.08.04]] (_cancelled_)
-* #11 / 2015.07.28: [[Agenda|Community Council Agenda 2015.07.28]], [[Summary|Community Council Summary 2015.07.28]] & [[Log|Community Council Log 2015.07.28]]
-* #10 / 2015.07.21: [[Agenda|Community Council Agenda 2015.07.21]] (_cancelled_)
-* #9 / 2015.07.14: [[Agenda|Community Council Agenda 2015.07.14]], [[Summary|Community Council Summary 2015.07.14]] & [[Log|Community Council Log 2015.07.14]]
-* #8 / 2015.07.07: [[Agenda|Community Council Agenda 2015.07.07]], [[Summary|Community Council Summary 2015.07.07]] & [[Log|Community Council Log 2015.07.07]]
-* #7 / 2015.06.30: [[Agenda|Community Council Agenda 2015.06.30]] (_cancelled_)
-* #6 / 2015.06.23: [[Agenda|Community Council Agenda 2015.06.23]] (_cancelled_)
-* #5 / 2015.06.16: [[Agenda|Community Council Agenda 2015.06.16]], [[Summary|Community Council Summary 2015.06.16]] & [[Log|Community Council Log 2015.06.16]]
-* #4 / 2015.06.09: [[Agenda|Community Council Agenda 2015.06.09]] (_cancelled_)
-* #3 / 2015.06.02: [[Agenda|Community Council Agenda 2015.06.02]], [[Summary|Community Council Summary 2015.06.02]] & [[Log|Community Council Log 2015.06.02]]
-* #2 / 2015.05.26: [[Agenda|Community Council Agenda 2015.05.26]], [[Summary|Community Council Summary 2015.05.26]] & [[Log|Community Council Log 2015.05.26]]
-* #1 / 2015.05.12: [[Agenda|Community Council Agenda 2015.05.12]], [[Summary|Community Council Summary 2015.05.12]] & [[Log|Community Council Log 2015.05.12]]
+* 2015.08.18: (_cancelled_)
+* 2015.08.11: (_cancelled_)
+* 2015.08.04 / #12: [[Agenda|Community Council Agenda 2015.08.04]] (_cancelled_)
+* 2015.07.28 / #11: [[Agenda|Community Council Agenda 2015.07.28]], [[Summary|Community Council Summary 2015.07.28]] & [[Log|Community Council Log 2015.07.28]]
+* 2015.07.21 / #10: [[Agenda|Community Council Agenda 2015.07.21]] (_cancelled_)
+* 2015.07.14 / #9: [[Agenda|Community Council Agenda 2015.07.14]], [[Summary|Community Council Summary 2015.07.14]] & [[Log|Community Council Log 2015.07.14]]
+* 2015.07.07 / #8: [[Agenda|Community Council Agenda 2015.07.07]], [[Summary|Community Council Summary 2015.07.07]] & [[Log|Community Council Log 2015.07.07]]
+* 2015.06.30 / #7: [[Agenda|Community Council Agenda 2015.06.30]] (_cancelled_)
+* 2015.06.23 / #6: [[Agenda|Community Council Agenda 2015.06.23]] (_cancelled_)
+* 2015.06.16 / #5: [[Agenda|Community Council Agenda 2015.06.16]], [[Summary|Community Council Summary 2015.06.16]] & [[Log|Community Council Log 2015.06.16]]
+* 2015.06.09 / #4: [[Agenda|Community Council Agenda 2015.06.09]] (_cancelled_)
+* 2015.06.02 / #3: [[Agenda|Community Council Agenda 2015.06.02]], [[Summary|Community Council Summary 2015.06.02]] & [[Log|Community Council Log 2015.06.02]]
+* 2015.05.26 / #2: [[Agenda|Community Council Agenda 2015.05.26]], [[Summary|Community Council Summary 2015.05.26]] & [[Log|Community Council Log 2015.05.26]]
+* 2015.05.12 / #1: [[Agenda|Community Council Agenda 2015.05.12]], [[Summary|Community Council Summary 2015.05.12]] & [[Log|Community Council Log 2015.05.12]]
