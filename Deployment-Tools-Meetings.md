@@ -10,6 +10,7 @@ Tuesday 18/8/2015 at 7:00 UTC (16:00 JST, 9:00 CEST, 00:00 PDT)
 * JuJu Ubuntu Reviews
 * Fuel Plugin
 * RDO Manager
+* All-in-one Kilo + 2015.06
 * Open Floor
 
 ## Previous Meeting Logs
