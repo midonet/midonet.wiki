@@ -11,6 +11,7 @@
 * FWaaS
 
 ## Previous Meetings' Logs
+* [[2015.08.25|Integration Log 2015.08.25]]
 * [[2015.08.11|Integration Log 2015.08.11]]
 * [[2015.07.28|Integration Log 2015.07.28]]
 * [[2015.07.14|Integration Log 2015.07.14]]
