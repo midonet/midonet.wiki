@@ -15,6 +15,34 @@ Full logs
 ---------
 
 ```
+lucas [5:10 PM] 
+set the channel topic: Deployment Tools Meetings
+
+devvesa [5:10 PM] 
+o/
+
+lucas [5:11 PM] 
+hi @devvesa
+
+lucas [5:11 PM]
+who else is here today?
+
+carmela [5:11 PM] 
+hi!
+
+red [5:12 PM] 
+o/
+
+galo [5:13 PM] 
+hi
+
+vdo [5:13 PM] 
+yo
+
+lucas [5:13 PM] 
+well I guess the agenda is the same as the last week so let’s start
+
+lucas [5:13 PM] 
 set the channel topic: Puppet Modules
 
 devvesa [5:14 PM] 
