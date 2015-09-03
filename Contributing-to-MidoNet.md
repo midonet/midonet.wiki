@@ -56,10 +56,10 @@ A good way to familiarize yourself with MidoNet code is to review the submitted 
 
 
 ## Helping with Documentation
-You are welcome to contribute to the MidoNet documentation, by either opening a ticket or personally editing the sources. The documentation repository is publicly available on GitHub. The documentation is written in AsciiDoc format, which is similar to wiki markdown, so it is user friendly and easy to edit (see
+You are welcome to contribute to the MidoNet documentation, by either [opening a ticket](https://midonet.atlassian.net/projects/MND/summary) or personally editing the sources. The [documentation repository](https://github.com/midonet/midonet-docs) is publicly available on GitHub. The documentation is written in AsciiDoc format, which is similar to wiki markdown, so it is user friendly and easy to edit (see
 http://en.wikipedia.org/wiki/AsciiDoc for more information).
 
-Similar to MidoNet code, to contribute to documentation you must sign the MidoNet Contributor License Agreement (CLA).
+Similar to MidoNet code, to contribute to documentation you must sign the [MidoNet Contributor License Agreement (CLA)](https://rightsignature.com/forms/Midokura-Contribu-70cd64/token/8ad6e7b19d8).
 
 
 ## Community interaction guidelines
