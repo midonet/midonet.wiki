@@ -44,6 +44,45 @@ To install MidoNet on Ubuntu, refer to the [Quick Start Guides](http://docs.mido
 
 Those who would like to try out MidoNet on operating systems derived from RHEL or Fedora, such as CentOS, Scientific Linux and others may use the same procedure as that for RHEL, above, with the exceptions outlined here: [guide on RDO wiki](https://www.rdoproject.org/MidoNet_integration).
 
+### Building Packages Quickstart
+This quick start guide will install the necessary prerequisites and build dependencies needed for MidoNet, then build the project and all its modules. On an Ubuntu 14.04.2 LTS with 4 CPUs, 8Gb RAM and 40Gb Disk space, the time needed to build the Debian and RPM packages is roughly 7 minutes without tests. Note that the quality of internet connection and availability of resources needed from the internet can effect this value. To install protobuf takes roughly 5 minutes.
+```
+ ~$ sudo apt-get install git -y
+ ~$ git clone http://github.com/midonet/midonet
+
+ ~$ echo | sudo add-apt-repository ppa:openjdk-r/ppa
+ ~$ sudo apt-get update
+ ~$ sudo apt-get install openjdk-8-jdk -y
+
+ ~$ sudo apt-get install ruby-dev build-essential -y
+ ~$ sudo apt-get install -y ruby rpm ruby-ronn && sudo gem install fpm
+
+ ~$ wget https://github.com/google/protobuf/releases/download/v2.6.1/protobuf-2.6.1.tar.gz
+ ~$ tar -xzf protobuf-2.6.1.tar.gz
+ ~$ cd protobuf-2.6.1
+ ~$ ./configure
+ ~$ make
+ ~$ sudo make install
+ ~$ sudo ldconfig
+ ~$ cd -
+ ~$ rm -rf protobuf-2.6.1
+ ~$ rm protobuf-2.6.1.tar.gz
+
+ ~$ cd midonet
+ ~/midonet$ ./gradlew debian -x test
+ ~/midonet$ ./gradlew rpm -x test 
+```
+
+The resulting packages can be found in the following locations:
+```
+ ./midolman/build/packages/midolman***.deb
+ ./cluster/midonet-cluster/build/packages/midonet-cluster***.deb
+ ./python-midonetclient/python-midonetclient***.deb
+		
+ ./midolman/build/packages/midolman-5.0-0.0.***.el7.noarch.rpm
+ ./cluster/midonet-cluster/build/packages/midonet-cluster-5.0-0.0.***.el7.noarch.rpm
+ ./python-midonetclient/python-midonetclient-5.0-0.0.***.el7.noarch.rpm
+```
 ## Getting up to speed with MidoNet
 Before you can start playing around with MidoNet, log in to the OpenStack dashboard (Horizon) as a cloud administrative user, and create a MidoNet project with these pieces in place:
 
