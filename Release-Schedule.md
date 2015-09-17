@@ -8,6 +8,7 @@
 | version 2015.06.1 |                                 | [[Released|MidoNet-2015.06.1-Release-Notes]] | July 15, 2015   |
 | version 2015.06.2 | Current stable release                                 | [[Released|MidoNet-2015.06.2-Release-Notes]] | August 7, 2015   |
 | version 5.0.0   | [[Under development|MidoNet-5.0.0-Release-Schedule]] | Due                                          | September, 2015 |
+| version 5.1.0   | Planning |                                            | December, 2015 |
 
 ## Overall backlog
 The overall backlog of Enhancement and New features for MidoNet is available [here](https://midonet.atlassian.net/issues/?filter=10000).
