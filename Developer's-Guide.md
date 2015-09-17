@@ -121,11 +121,28 @@ $ git review <target_branch>
 ### Message
 For the commit message, follow the rules below:
 
-* The first line should be a brief summary of the patch, limited to 50 characters
-* There should be a blank line after the first line
-* Starting from the third line, provide a detailed description of the change.  Each line should not exceed 72 characters.
+* The first line should be a brief summary of the patch, limited to 50 characters, preferably identifying the targeted component.
+* Add a blank line after the first line.
+* Provide a detailed description of the change. Each line should not exceed 72 characters.
 * Insert a blank line after the detailed description.
-* Put 'Change-id', 'Fixes: #JIRA_ISSUE_ID' and 'Implements: BLUEPRINT_NAME' at the bottom.
+* If the patch relates to a JIRA issue, add a line with 'Ref: JIRA_ISSUE_ID'.
+* If the patch is implementing a blueprint, add a line with 'Implements: BLUEPRINT_NAME'.
+* Add a Gerrit 'Change-id' line.
+* Add a Git 'Signed-off-by' line (using `git commit -s` or `git commit --sign-off`).
+
+* Example: 
+  
+  ```
+  Agent: Adds example commit message
+
+  This patch adds an example commit message, required by the Developer's
+  Guide, which doesn't really have anything to do with the agent. Note
+  that the lines don't exceed 72 characters.
+
+  Ref: MNA-999999
+  Change-Id: Idb8bfd1357bb128bc05a366c312c0caa687f12b1
+  Signed-off-by: Art Vandelay <art@vandelayindustries.com>
+  ```
 
 ### Content
 For the commit itself, follow the rules below:
