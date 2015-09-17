@@ -116,7 +116,9 @@ To upload your change after addressing review comments:
 $ git commit -a --amend
 $ git review <target_branch>
 ```
-## Git Commit Message
+## Git Commit
+
+### Message
 For the commit message, follow the rules below:
 
 * The first line should be a brief summary of the patch, limited to 50 characters
@@ -124,6 +126,17 @@ For the commit message, follow the rules below:
 * Starting from the third line, provide a detailed description of the change.  Each line should not exceed 72 characters.
 * Insert a blank line after the detailed description.
 * Put 'Change-id', 'Fixes: #JIRA_ISSUE_ID' and 'Implements: BLUEPRINT_NAME' at the bottom.
+
+### Content
+For the commit itself, follow the rules below:
+
+* Only one fix/improvement/cleanup per patch. If you find yourlsef writing a
+  commit message that says that the patch does this *and* that, there's a high
+  chance you should be making two commits. Different commits make reviewing,
+  bisecting and backporting easier.
+* Do not mix formatting or other cleanups with fixes and improvements on the
+  same patch, otherwise you are introducing a lot of noise when reviewing, git
+  blaming and backporting.
 
 ## Coding Standards
 ### Java and Scala
