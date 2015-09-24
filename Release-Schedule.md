@@ -10,5 +10,7 @@
 | version 5.0.0   | [[Under development|MidoNet-5.0.0-Release-Schedule]] | Due                                          | September, 2015 |
 | version 5.1.0   | Planning |                                            | December, 2015 |
 
+See also the MidoNet [[release cycle]].
+
 ## Overall backlog
 The overall backlog of Enhancement and New features for MidoNet is available [here](https://midonet.atlassian.net/issues/?filter=10000).
