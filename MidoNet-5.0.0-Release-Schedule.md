@@ -4,5 +4,5 @@ See the [full list](https://midonet.atlassian.net/projects/MNA/versions/11200) o
 ## Milestones
 | Date               | Milestone   |
 |:-------------------|:------------|
-| September 1, 2015  | Code Freeze |
-| September 25, 2015 | Release     |
+| September 18, 2015 | Code Freeze |
+| September 30, 2015 | Release     |
