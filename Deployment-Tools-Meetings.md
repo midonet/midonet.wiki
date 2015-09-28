@@ -4,7 +4,7 @@
 
 ## Agenda for the Next Meeting
 
-Tuesday 18/8/2015 at 7:00 UTC (16:00 JST, 9:00 CEST, 00:00 PDT)
+Tuesday 29/9/2015 at 7:00 UTC (16:00 JST, 9:00 CEST, 00:00 PDT)
 
 * Puppet Modules
 * JuJu Ubuntu Reviews
