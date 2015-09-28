@@ -1,0 +1,67 @@
+## Introduction
+The first-ever MidoNet Mini-Summit will take place in **Tokyo, Japan** on **Monday, 26 October 2015**  - the day just before [OpenStack Summit Tokyo](https://www.openstack.org/summit/tokyo-2015/).
+
+The program consists of two parts:
+* **Presentations** (morning & afternoon)
+* **Mini-Training** (afternoon only)
+
+Accordingly, there's two kinds of tickets:
+* Mini-Summit: Access to **all presentations**
+* Mini-Training: Access to the **morning presentations** & participation in the **hands-on mini-training** in the afternoon
+
+While the Mini-Summit tickets are available free of charge, the strictly limited Mini-Training tickets cost USD 50 (plus fees) to cover some of our costs. Please note, that you'll only need either ticket, not both.
+
+## Registration
+All tickets are available from [Eventbrite](http://www.eventbrite.com/e/midonet-mini-summit-tickets-18235379511).
+
+## Schedule
+As detailed below, the Mini-Summit opens doors at 9 AM and ends at about 6 PM, with doors closing at 7 PM. The Mini-Training will run roughly from 2 PM through 6 PM.
+
+Time                                  | Duration | Speaker                                             | Presentation
+-------------------------------------:|:--------:|:---------------------------------------------------:|:------------
+At&nbsp;09:00&nbsp;AM                 |          |                                                     | Doors Open
+09:00&nbsp;AM<br>-&nbsp;09:45&nbsp;AM | 45 min   |                                                     | Registration & Breakfast
+09:45&nbsp;AM<br>-&nbsp;10:00&nbsp;AM | 15 min   | Sandro Mathys<br>(Midokura)                         | Welcome & Agenda
+10:00&nbsp;AM<br>-&nbsp;10:30&nbsp;AM | 30 min   | Dan Mihai Dumitriu<br>(Midokura)                    | Keynote: A Brief History of MidoNet
+10:30&nbsp;AM<br>-&nbsp;11:00&nbsp;AM | 30 min   | JF Joly<br>(Midokura)                               | MidoNet Vision & Roadmap
+11:00&nbsp;AM<br>-&nbsp;11:30&nbsp;AM | 30 min   | Richard Raseley<br>(Puppetlabs)                     | Community User Story (Title TBD)
+11:30&nbsp;AM<br>-&nbsp;12:00&nbsp;PM | 30 min   | Chris Janiszewski<br>(Red Hat)                      | Walk Through a Software Defined Everything PoC<br>(featuring MidoNet & Ceph)
+12:00&nbsp;PM<br>-&nbsp;01:30&nbsp;PM | 90 min   |                                                     | Networking Lunch
+01:30&nbsp;PM<br>-&nbsp;02:00&nbsp;PM | 30 min   | Toni Segura (Midokura) &<br>Jaume Devesa (Midokura) | Puppet, and Fuel, and Juju, and RDO Manager! Oh, my!
+02:00&nbsp;PM<br>-&nbsp;02:30&nbsp;PM | 30 min   | Taku Fukushima<br>(Midokura)                        | Container Orchestration Integration:<br>OpenStack Kuryr & Apache Mesos
+02:30&nbsp;PM<br>-&nbsp;03:00&nbsp;PM | 30 min   | Samir Ibradzic<br>(Midokura)                        | Operations Experience
+03:00&nbsp;PM<br>-&nbsp;03:30&nbsp;PM | 30 min   | Tomoe Sugihara<br>(Midokura)                        | Testing MidoNet
+03:30&nbsp;PM<br>-&nbsp;04:00&nbsp;PM | 30 min   |                                                     | Coffee Break
+04:00&nbsp;PM<br>-&nbsp;05:00&nbsp;PM | 60 min   | Pino de Candia<br>(Midokura)                        | Technical Deep Dive into MidoNet
+05:00&nbsp;PM<br>-&nbsp;05:30&nbsp;PM | 30 min   | Mike Ford<br>(Midokura)                             | Troubleshooting MidoNet
+05:30&nbsp;PM<br>-&nbsp;06:00&nbsp;PM | 30 min   | Sandro Mathys<br>(Midokura)                         | MidoNet Community
+At&nbsp;07:00&nbsp;PM                 |          |                                                     | Doors Close
+
+## Location
+The presentations and mini-training both have their own location, about 15 minutes walking distance from each other.
+
+### Presentations
+All presentations will take place in the _Docomo Innovation Village_ at _ARK Hills_:<br>
+> ARK Mori Building 31F<br>
+> 1-12-32 Akasaka, Minato-ku<br>
+> Tokyo 107-6001<br>
+> Japan<br>
+
+
+### Mini-Training
+The mini-training in the afternoon will take place in the offices of _Midokura Japan_:
+> Azabudai Hinoki Bldg. 6F<br>
+> 3-1-5 Azabudai, Minato-ku<br>
+> Tokyo 106-0041<br>
+> Japan<br>
+
+## Questions
+If you have any questions or comments regarding this event, please don't hesitate to get in touch with us!
+
+Here's the best options to do so:
+### Slack
+Join us in #general or #tokyo-mini-summit on Slack: https://slack.midonet.org
+### MidoNet Mailing List
+Post to our general purpose mailing list: https://lists.midonet.org/listinfo/midonet
+### Ask MidoNet
+Post on our questions & answers forum: https://ask.midonet.org
