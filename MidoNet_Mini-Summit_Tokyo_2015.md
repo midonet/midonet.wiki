@@ -42,18 +42,22 @@ The presentations and mini-training both have their own location, about 15 minut
 
 ### Presentations
 All presentations will take place in the _Docomo Innovation Village_ at _ARK Hills_:<br>
-> ARK Mori Building 31F<br>
+> [ARK Mori Building 31F](https://www.google.com/maps/place/%E3%82%A2%E3%83%BC%E3%82%AF%E6%A3%AE%E3%83%93%E3%83%AB/@35.6670861,139.7400055,17z/data=!3m1!5s0x60188b8525906deb:0x7a0e1c734095cb56!4m7!1m4!3m3!1s0x60188b8525d5d0e5:0x2144c7e49e77c6d4!2s1+Chome-12-32+Akasaka,+Minato-ku,+T%C5%8Dky%C5%8D-to+107-0052,+Japan!3b1!3m1!1s0x0000000000000000:0xefe340d1120a5937?hl=en)<br>
 > 1-12-32 Akasaka, Minato-ku<br>
 > Tokyo 107-6001<br>
 > Japan<br>
 
 
+
+
 ### Mini-Training
 The mini-training in the afternoon will take place in the offices of _Midokura Japan_:
-> Azabudai Hinoki Bldg. 6F<br>
+> [Azabudai Hinoki Bldg. 6F](https://www.google.com/maps/place/%E3%80%92106-0041+T%C5%8Dky%C5%8D-to,+Minato-ku,+Azabudai,+3+Chome%E2%88%921%E2%88%925+%E9%BA%BB%E5%B8%83%E5%8F%B0%E6%97%A5%E3%83%8E%E6%A8%B9%E3%83%93%E3%83%AB/@35.6608026,139.7384372,21z/data=!4m2!3m1!1s0x60188b995e06dc97:0x5d0cc70c68b083a4?hl=en)<br>
 > 3-1-5 Azabudai, Minato-ku<br>
 > Tokyo 106-0041<br>
 > Japan<br>
+
+
 
 ## Questions
 If you have any questions or comments regarding this event, please don't hesitate to get in touch with us!
