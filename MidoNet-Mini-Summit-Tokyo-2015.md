@@ -27,7 +27,7 @@ At&nbsp;09:00&nbsp;AM                 |          |                              
 11:00&nbsp;AM<br>-&nbsp;11:30&nbsp;AM | 30 min   | Richard Raseley<br>(Puppetlabs)                     | Community User Story (Title TBD)
 11:30&nbsp;AM<br>-&nbsp;12:00&nbsp;PM | 30 min   | Chris Janiszewski<br>(Red Hat)                      | Walk Through a Software Defined Everything PoC<br>(featuring MidoNet & Ceph)
 12:00&nbsp;PM<br>-&nbsp;01:30&nbsp;PM | 90 min   |                                                     | Networking Lunch
-01:30&nbsp;PM<br>-&nbsp;02:00&nbsp;PM | 30 min   | Toni Segura (Midokura) &<br>Jaume Devesa (Midokura) | Puppet, and Fuel, and Juju, and RDO Manager! Oh, my!
+01:30&nbsp;PM<br>-&nbsp;02:00&nbsp;PM | 30 min   | Toni Segura (Midokura) &<br>Carmela Rubinos (Midokura) | Puppet, and Fuel, and Juju, and RDO Manager! Oh, my!
 02:00&nbsp;PM<br>-&nbsp;02:30&nbsp;PM | 30 min   | Taku Fukushima<br>(Midokura)                        | Container Orchestration Integration:<br>OpenStack Kuryr & Apache Mesos
 02:30&nbsp;PM<br>-&nbsp;03:00&nbsp;PM | 30 min   | Samir Ibradzic<br>(Midokura)                        | Operations Experience
 03:00&nbsp;PM<br>-&nbsp;03:30&nbsp;PM | 30 min   | Tomoe Sugihara<br>(Midokura)                        | Testing MidoNet
