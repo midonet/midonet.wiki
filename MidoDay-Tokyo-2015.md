@@ -39,7 +39,7 @@ At&nbsp;09:00&nbsp;AM                 |          |                              
 ## Location
 The presentations and mini-training both have their own location, about 15 minutes walking distance from each other.
 
-### Presentations
+### Main Track
 All presentations will take place in the _Docomo Innovation Village_ at _ARK Hills_:<br>
 > [ARK Mori Building 31F](https://www.google.com/maps/place/%E3%82%A2%E3%83%BC%E3%82%AF%E6%A3%AE%E3%83%93%E3%83%AB/@35.6670861,139.7400055,17z/data=!3m1!5s0x60188b8525906deb:0x7a0e1c734095cb56!4m7!1m4!3m3!1s0x60188b8525d5d0e5:0x2144c7e49e77c6d4!2s1+Chome-12-32+Akasaka,+Minato-ku,+T%C5%8Dky%C5%8D-to+107-0052,+Japan!3b1!3m1!1s0x0000000000000000:0xefe340d1120a5937?hl=en)<br>
 > 1-12-32 Akasaka, Minato-ku<br>
