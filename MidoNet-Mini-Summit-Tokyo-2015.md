@@ -16,7 +16,7 @@ Accordingly, there's two kinds of tickets:
 While the Main Track tickets are available free of charge, the strictly limited Mini Training tickets cost USD 50 (plus fees) to cover some of our costs. Please note, that you'll only need either ticket, not both.
 
 ## Registration
-All tickets are available from [Eventbrite](http://www.eventbrite.com/e/midoday-tokyo-2015-tickets-18235379511).
+All tickets are available from [Eventbrite](https://midoday.midonet.org/tokyo-2015-registration).
 
 ## Schedule
 As detailed below, the MidoDay (Main Track) opens doors at 9 AM and ends at about 7 PM. The Mini Training will run roughly from 1:45 PM through 5:45 PM to allow participants to change location after lunch, and again before the reception.
