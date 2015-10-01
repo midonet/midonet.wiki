@@ -15,7 +15,7 @@ While the Mini-Summit tickets are available free of charge, the strictly limited
 All tickets are available from [Eventbrite](http://www.eventbrite.com/e/midonet-mini-summit-tickets-18235379511).
 
 ## Schedule
-As detailed below, the Mini-Summit opens doors at 9 AM and ends at about 6 PM, with doors closing at 7 PM. The Mini-Training will run roughly from 2 PM through 6 PM.
+As detailed below, the Mini-Summit opens doors at 9 AM and ends at about 7 PM. The Mini-Training will run roughly from 1:45 PM through 5:45 PM to allow participants to change location after lunch, and again before the reception.
 
 Time                                  | Duration | Speaker                                             | Presentation
 -------------------------------------:|:--------:|:---------------------------------------------------:|:------------
