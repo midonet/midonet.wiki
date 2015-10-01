@@ -1,21 +1,21 @@
 ## Introduction
-The first-ever MidoNet Mini-Summit will take place in **Tokyo, Japan** on **Monday, 26 October 2015**  - the day just before [OpenStack Summit Tokyo](https://www.openstack.org/summit/tokyo-2015/).
+The first-ever MidoDay will take place in **Tokyo, Japan** on **Monday, 26 October 2015**  - the day just before [OpenStack Summit Tokyo](https://www.openstack.org/summit/tokyo-2015/).
 
 The program consists of two parts:
 * **Presentations** (morning & afternoon)
-* **Mini-Training** (afternoon only)
+* **Mini Training** (afternoon only)
 
 Accordingly, there's two kinds of tickets:
-* Mini-Summit: Access to **all presentations**
-* Mini-Training: Access to the **morning presentations** & participation in the **hands-on mini-training** in the afternoon
+* Main Track: Access to **all presentations**
+* Mini Training: Access to the **morning presentations** & participation in the **hands-on mini-training** in the afternoon
 
-While the Mini-Summit tickets are available free of charge, the strictly limited Mini-Training tickets cost USD 50 (plus fees) to cover some of our costs. Please note, that you'll only need either ticket, not both.
+While the Main Track tickets are available free of charge, the strictly limited Mini Training tickets cost USD 50 (plus fees) to cover some of our costs. Please note, that you'll only need either ticket, not both.
 
 ## Registration
-All tickets are available from [Eventbrite](http://www.eventbrite.com/e/midonet-mini-summit-tickets-18235379511).
+All tickets are available from [Eventbrite](http://www.eventbrite.com/e/midoday-tokyo-2015-tickets-18235379511).
 
 ## Schedule
-As detailed below, the Mini-Summit opens doors at 9 AM and ends at about 7 PM. The Mini-Training will run roughly from 1:45 PM through 5:45 PM to allow participants to change location after lunch, and again before the reception.
+As detailed below, the MidoDay (Main Track) opens doors at 9 AM and ends at about 7 PM. The Mini Training will run roughly from 1:45 PM through 5:45 PM to allow participants to change location after lunch, and again before the reception.
 
 Time                                  | Duration | Speaker                                             | Presentation
 -------------------------------------:|:--------:|:---------------------------------------------------:|:------------
@@ -49,8 +49,8 @@ All presentations will take place in the _Docomo Innovation Village_ at _ARK Hil
 
 
 
-### Mini-Training
-The mini-training in the afternoon will take place in the offices of _Midokura Japan_:
+### Mini Training
+The Mini Training in the afternoon will take place in the offices of _Midokura Japan_:
 > [Azabudai Hinoki Bldg. 6F](https://www.google.com/maps/place/%E3%80%92106-0041+T%C5%8Dky%C5%8D-to,+Minato-ku,+Azabudai,+3+Chome%E2%88%921%E2%88%925+%E9%BA%BB%E5%B8%83%E5%8F%B0%E6%97%A5%E3%83%8E%E6%A8%B9%E3%83%93%E3%83%AB/@35.6608026,139.7384372,21z/data=!4m2!3m1!1s0x60188b995e06dc97:0x5d0cc70c68b083a4?hl=en)<br>
 > 3-1-5 Azabudai, Minato-ku<br>
 > Tokyo 106-0041<br>
