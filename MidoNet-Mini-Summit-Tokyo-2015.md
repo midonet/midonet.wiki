@@ -1,3 +1,7 @@
+# MidoDay Tokyo 2015
+
+Heads-up: this event has been renamed from MidoNet Mini-Summit to MidoDay Tokyo 2015. To preserve the URL, the page title was not changed while everything else was.
+
 ## Introduction
 The first-ever MidoDay will take place in **Tokyo, Japan** on **Monday, 26 October 2015**  - the day just before [OpenStack Summit Tokyo](https://www.openstack.org/summit/tokyo-2015/).
 
