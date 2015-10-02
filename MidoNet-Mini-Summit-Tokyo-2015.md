@@ -36,7 +36,7 @@ At&nbsp;09:00&nbsp;AM                 |          |                              
 02:30&nbsp;PM<br>-&nbsp;03:00&nbsp;PM | 30 min   | Samir Ibradzic<br>(Midokura)                        | Operations Experience
 03:00&nbsp;PM<br>-&nbsp;03:30&nbsp;PM | 30 min   | Tomoe Sugihara<br>(Midokura)                        | Testing MidoNet
 03:30&nbsp;PM<br>-&nbsp;04:00&nbsp;PM | 30 min   |                                                     | Coffee Break
-04:00&nbsp;PM<br>-&nbsp;05:00&nbsp;PM | 60 min   | Pino de Candia<br>(Midokura)                        | Technical Deep Dive into MidoNet
+04:00&nbsp;PM<br>-&nbsp;05:00&nbsp;PM | 60 min   | Pino de Candia<br>(Midokura)                        | Technical Deep Dive into MidoNet (incl. SDN, NFV, etc.)
 05:00&nbsp;PM<br>-&nbsp;05:30&nbsp;PM | 30 min   | Mike Ford<br>(Midokura)                             | Troubleshooting MidoNet
 05:30&nbsp;PM<br>-&nbsp;06:00&nbsp;PM | 30 min   | Sandro Mathys<br>(Midokura)                         | MidoNet Community
 06:00&nbsp;PM<br>-&nbsp;07:00&nbsp;PM | 60 min   | Networking Reception                                | MidoNet Community
