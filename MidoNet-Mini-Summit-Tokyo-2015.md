@@ -67,7 +67,7 @@ If you have any questions or comments regarding this event, please don't hesitat
 
 Here's the best options to do so:
 ### Slack
-Join us in #general or #tokyo-mini-summit on Slack: https://slack.midonet.org
+Join us in #general or #midoday-tokyo-2015 on Slack: https://slack.midonet.org
 ### MidoNet Mailing List
 Post to our general purpose mailing list: https://lists.midonet.org/listinfo/midonet
 ### Ask MidoNet
