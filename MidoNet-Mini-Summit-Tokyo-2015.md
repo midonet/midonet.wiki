@@ -41,7 +41,7 @@ At&nbsp;09:00&nbsp;AM                 |          |                              
 04:00&nbsp;PM<br>-&nbsp;05:00&nbsp;PM | 60 min   | Pino de Candia<br>(Midokura)                        | Technical Deep Dive into MidoNet (incl. SDN, NFV, etc.)
 05:00&nbsp;PM<br>-&nbsp;05:30&nbsp;PM | 30 min   | Mike Ford<br>(Midokura)                             | Troubleshooting MidoNet
 05:30&nbsp;PM<br>-&nbsp;06:00&nbsp;PM | 30 min   | Sandro Mathys<br>(Midokura)                         | MidoNet Community
-06:00&nbsp;PM<br>-&nbsp;07:00&nbsp;PM | 60 min   | Networking Reception                                | M
+06:00&nbsp;PM<br>-&nbsp;07:00&nbsp;PM | 60 min   | Networking Reception                                | 
 ## Location
 The presentations and mini-training both have their own location, about 15 minutes walking distance from each other.
 
