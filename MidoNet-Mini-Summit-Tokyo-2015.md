@@ -21,6 +21,8 @@ All tickets are available from [Eventbrite](https://midoday.midonet.org/tokyo-20
 ## Schedule
 As detailed below, the MidoDay (Main Track) opens doors at 9 AM and ends at about 7 PM. The Mini Training will run roughly from 1:45 PM through 5:45 PM to allow participants to change location after lunch, and again before the reception.
 
+**Note: Mini-Training Participants will only join the morning sessions.**
+
 Time                                  | Duration | Speaker                                             | Presentation
 -------------------------------------:|:--------:|:---------------------------------------------------:|:------------
 At&nbsp;09:00&nbsp;AM                 |          |                                                     | Doors Open
