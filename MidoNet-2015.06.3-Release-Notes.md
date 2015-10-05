@@ -21,7 +21,7 @@ URL of the repositories:
 | zookeeper                     | 3.4.5+dfsg-1       | 3.4.5-1                |
 | midolman                      | 2015.06.3          | 2015.06.3-1.0          |
 | midonet-api                   | 2015.06.3          | 2015.06.3-1.0          |
-| python-neutron-plugin-midonet | 2015.1.0           | 2015.1.0-1             |
+| python-neutron-plugin-midonet | 2015.06.3          | 2015.06.3-1             |
 
 ## Fixed issues
 
