@@ -25,7 +25,7 @@ URL of the repositories:
 
 ## Fixed issues
 
-See the complete list of solved issues in [MidoNet Jira](https://midonet.atlassian.net/browse/MNA-680?jql=statusCategory%20%3D%20done%20AND%20project%20%3D%2010100%20AND%20fixVersion%20%3D%2011501%20ORDER%20BY%20priority%20DESC%2C%20key%20ASC).
+See the complete list of solved issues in [MidoNet Jira](https://midonet.atlassian.net/browse/MNA-786?jql=statusCategory%20%3D%20done%20AND%20project%20%3D%20MidoNet%20AND%20fixVersion%20%3D%202015.06.3%20ORDER%20BY%20priority%20DESC%2C%20key%20ASC).
 
 Note for a change of options in mm-dpctl:
 
