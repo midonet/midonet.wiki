@@ -13,7 +13,7 @@ Accordingly, there's two kinds of tickets:
 * Main Track: Access to **all presentations**
 * Mini Training: Access to the **morning presentations** & participation in the **hands-on mini-training** in the afternoon
 
-While the Main Track tickets are available free of charge, the strictly limited Mini Training tickets cost USD 50 (plus fees) to cover some of our costs. Please note, that you'll only need either ticket, not both.
+While the **Main Track tickets are available free of charge**, the strictly limited **Mini Training tickets cost USD 50** (plus fees) to cover some of our costs. Please note, that you'll only need either ticket, not both.
 
 ## Registration
 All tickets are available from [Eventbrite](https://midoday.midonet.org/tokyo-2015-registration).
