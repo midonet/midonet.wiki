@@ -30,7 +30,7 @@ At&nbsp;09:00&nbsp;AM                 |          |                              
 09:45&nbsp;AM<br>-&nbsp;10:00&nbsp;AM | 15 min   | Sandro Mathys<br>(Midokura)                         | Welcome & Agenda
 10:00&nbsp;AM<br>-&nbsp;10:30&nbsp;AM | 30 min   | Dan Mihai Dumitriu<br>(Midokura)                    | Keynote: A Brief History of MidoNet
 10:30&nbsp;AM<br>-&nbsp;11:00&nbsp;AM | 30 min   | JF Joly<br>(Midokura)                               | MidoNet Vision & Roadmap
-11:00&nbsp;AM<br>-&nbsp;11:30&nbsp;AM | 30 min   | Richard Raseley<br>(Puppetlabs)                     | Community User Story (Title TBD)
+11:00&nbsp;AM<br>-&nbsp;11:30&nbsp;AM | 30 min   | Cody Herriges<br>(Puppetlabs)                       | Community User Story (Title TBD)
 11:30&nbsp;AM<br>-&nbsp;12:00&nbsp;PM | 30 min   | Chris Janiszewski<br>(Red Hat)                      | Walk Through a Software Defined Everything PoC<br>(featuring MidoNet & Ceph)
 12:00&nbsp;PM<br>-&nbsp;01:30&nbsp;PM | 90 min   |                                                     | Networking Lunch
 01:30&nbsp;PM<br>-&nbsp;02:00&nbsp;PM | 30 min   | Toni Segura (Midokura) &<br>Carmela Rubinos (Midokura) | Puppet, and Fuel, and Juju, and RDO Manager! Oh, my!
