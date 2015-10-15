@@ -14,7 +14,12 @@ In order to insert and chain services such as packet filters, MidoNet offers an 
 This is currently in technical preview.
 
 ### Port mirroring
-Users are able to mirror a port inside MidoNet and send it to another port and/or device/vm.
+Users are able to mirror any device : ports, bridge, routers
+
+The mirror can be applied on input or output.
+
+Multiple mirrors can be added to the same device.
+
 
 ### FWaaS
 Neutron FWaaS is a tenant-facing API to configure FW Policy (set of ACCEPT/DROP rules) and attach FW instances to Tenant Routers. The router-level Firewall is another layer of security managed by the Tenant Admin, on top of that provided by Security Groups (often managed by Tenant Users).
