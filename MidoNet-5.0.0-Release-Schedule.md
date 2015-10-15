@@ -1,4 +1,33 @@
 ## Feature list
+
+### Allowed Address Pairs and Port Security
+Allowed address pairs is an API to configure which IP/MAC addresses a VM can receive/send traffic for. This is needed by VRRH/HSRP type protocols. By default Neutron only allows a VM to send/receive traffic for 1 MAC, 1 IPv4 and 2 IPv6 (link-local and subnet address).
+
+Port security is an API that allows turning off all IP anti-spoofing protection and Security Groups for a VM. This is needed when a VM acts as a Router because it will be forwarding traffic for arbitrary IP addresses and L4 ports.
+
+### Extra Routes
+Neutron routers by default get routes to the networks on which they have interfaces (and a default route to their "gateway" interface). When VMs act as Routers, the Neutron virtual router may need to forward traffic for specific prefixes to the VM. The Extra Routes API allows managing these additional routes.
+
+### Service chaining
+
+### Port mirroring
+Users are able to mirror a port inside MidoNet and send it to another port and/or device/vm.
+
+### FWaaS
+Neutron FWaaS is a tenant-facing API to configure FW Policy (set of ACCEPT/DROP rules) and attach FW instances to Tenant Routers. The router-level Firewall is another layer of security managed by the Tenant Admin, on top of that provided by Security Groups (often managed by Tenant Users).
+
+### Multiple BGP sessions
+For redundancy, a user wants to configure multiple BGP sessions for one virtual port.
+
+### Embedded metadata service provided by MidoNet host agent
+Currently, DHCP agent is used as the metadata server proxy. This is the last agent that MidoNet depends on, and the presence of the agent complicates deployment, especially setting up HA. This epic is to remove the need for this agent in our deployment to provide metadata service.
+
+All MN Agents (on any compute) will be able to proxy Metadata requests to Nova and back to the requesting VMs.
+
+### Neutron LBaaS reference implementation
+It is now possible to use Neutron LBaaS reference implementation (HAproxy in Kilo) instead of MidoNet native Load Balancer.
+
+### Others
 See the [full list](https://midonet.atlassian.net/projects/MNA/versions/11200) of New Features and Bug fixes in Jira.
 
 ## Milestones
