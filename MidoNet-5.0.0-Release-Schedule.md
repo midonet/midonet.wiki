@@ -9,6 +9,9 @@ Port security is an API that allows turning off all IP anti-spoofing protection 
 Neutron routers by default get routes to the networks on which they have interfaces (and a default route to their "gateway" interface). When VMs act as Routers, the Neutron virtual router may need to forward traffic for specific prefixes to the VM. The Extra Routes API allows managing these additional routes.
 
 ### Service chaining
+In order to insert and chain services such as packet filters, MidoNet offers an API that enables L2 service insertion.
+
+This is currently in technical preview.
 
 ### Port mirroring
 Users are able to mirror a port inside MidoNet and send it to another port and/or device/vm.
