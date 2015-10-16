@@ -4,19 +4,27 @@
 ## Feature list
 
 ### Allowed Address Pairs and Port Security
+Reference: [MNA-412](https://midonet.atlassian.net/browse/MNA-412)
+
 Allowed address pairs is an API to configure which IP/MAC addresses a VM can receive/send traffic for. This is needed by VRRH/HSRP type protocols. By default Neutron only allows a VM to send/receive traffic for 1 MAC, 1 IPv4 and 2 IPv6 (link-local and subnet address).
 
 Port security is an API that allows turning off all IP anti-spoofing protection and Security Groups for a VM. This is needed when a VM acts as a Router because it will be forwarding traffic for arbitrary IP addresses and L4 ports.
 
 ### Extra Routes
+Reference: [MNA-718](https://midonet.atlassian.net/browse/MNA-718)
+
 Neutron routers by default get routes to the networks on which they have interfaces (and a default route to their "gateway" interface). When VMs act as Routers, the Neutron virtual router may need to forward traffic for specific prefixes to the VM. The Extra Routes API allows managing these additional routes.
 
 ### Service chaining
+Reference: [MNA-912](https://midonet.atlassian.net/browse/MNA-912)
+
 In order to insert and chain services such as packet filters, MidoNet offers an API that enables L2 service insertion.
 
 This is currently in technical preview.
 
 ### Port mirroring
+Reference: [MNA-205](https://midonet.atlassian.net/browse/MNA-205)
+
 Users are able to mirror any device : ports, bridge, routers
 
 The mirror can be applied on input or output.
@@ -25,17 +33,25 @@ Multiple mirrors can be added to the same device.
 
 
 ### FWaaS
+Reference: [MNA-55](https://midonet.atlassian.net/browse/MNA-55)
+
 Neutron FWaaS is a tenant-facing API to configure FW Policy (set of ACCEPT/DROP rules) and attach FW instances to Tenant Routers. The router-level Firewall is another layer of security managed by the Tenant Admin, on top of that provided by Security Groups (often managed by Tenant Users).
 
 ### Multiple BGP sessions
+Reference: [MNA-494](https://midonet.atlassian.net/browse/MNA-494)
+
 For redundancy, a user wants to configure multiple BGP sessions for one virtual port.
 
 ### Embedded metadata service provided by MidoNet host agent
+Reference: [MNA-61](https://midonet.atlassian.net/browse/MNA-61)
+
 Currently, DHCP agent is used as the metadata server proxy. This is the last agent that MidoNet depends on, and the presence of the agent complicates deployment, especially setting up HA. This epic is to remove the need for this agent in our deployment to provide metadata service.
 
 All MN Agents (on any compute) will be able to proxy Metadata requests to Nova and back to the requesting VMs.
 
 ### Neutron LBaaS reference implementation
+Reference: [MNA-725](https://midonet.atlassian.net/browse/MNA-725)
+
 It is now possible to use Neutron LBaaS reference implementation (HAproxy in Kilo) instead of MidoNet native Load Balancer.
 
 ### Others
