@@ -138,7 +138,7 @@ That's the same than `nsdb` ones:
 
 Please note that current midonet puppet module does not create the tunnel zones. We are aware that has to be improved. Meanwhile, follow the official docs doing it manually:
 
-http://docs.midonet.org/docs/latest/quick-start-guide/ubuntu-1404_juno/content/_midonet_host_registration.html
+https://docs.midonet.org/docs/latest/quick-start-guide/ubuntu-1404_juno/content/_midonet_host_registration.html
 
 And the same for `compute2` (although is quite posible you'll run out of resources here!. Do it only if you need it)
 

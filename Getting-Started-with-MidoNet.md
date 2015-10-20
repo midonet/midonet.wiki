@@ -18,7 +18,7 @@ In order to install MidoNet you will need to be familiar with the basic concepts
 We recommend you read the following:
 
 * [[Overview of MidoNet|Home]] features and architecture
-* [Reference Architecture](http://docs.midonet.org/docs/latest/reference-architecture/)
+* [Reference Architecture](https://docs.midonet.org/docs/latest/reference-architecture/)
 
 ## Before you start
 As any software, MidoNet has prerequisites that must be carefully reviewed before the install.
@@ -40,7 +40,7 @@ Follow the [[Install from sources]] guide.
 ### Install from packages
 This is the recommended way to install MidoNet for production, pre-production or lab environments.
 
-To install MidoNet on Ubuntu, refer to the [Quick Start Guides](http://docs.midonet.org/).
+To install MidoNet on Ubuntu, refer to the [Quick Start Guides](https://docs.midonet.org/).
 
 Those who would like to try out MidoNet on operating systems derived from RHEL or Fedora, such as CentOS, Scientific Linux and others may use the same procedure as that for RHEL, above, with the exceptions outlined here: [guide on RDO wiki](https://www.rdoproject.org/MidoNet_integration).
 
@@ -258,6 +258,6 @@ The command output shows the following information:
 * The IP address assigned to the host(s)
 
 ## Go further with MidoNet
-See the MidoNet operations guide and API reference in the [Documentation](http://docs.midonet.org/) site.
+See the MidoNet operations guide and API reference in the [Documentation](https://docs.midonet.org/) site.
 
 In particular, you will find in the operations guide instructions to setup the gateway nodes using BGP.
