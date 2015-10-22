@@ -76,9 +76,9 @@ This quick start guide will install the necessary prerequisites and build depend
 The resulting packages can be found in the following locations:
 ```
  ./midolman/build/packages/midolman***.deb
- ./cluster/midonet-cluster/build/packages/midonet-cluster***.deb
+ ./midonet-cluster/build/packages/midonet-cluster***.deb
  ./python-midonetclient/python-midonetclient***.deb
-		
+ ./midonet-util/build/packages/midonet-tools***.deb		
  ./midolman/build/packages/midolman-5.0-0.0.***.el7.noarch.rpm
  ./cluster/midonet-cluster/build/packages/midonet-cluster-5.0-0.0.***.el7.noarch.rpm
  ./python-midonetclient/python-midonetclient-5.0-0.0.***.el7.noarch.rpm
