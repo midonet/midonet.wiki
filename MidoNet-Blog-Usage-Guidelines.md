@@ -1,4 +1,4 @@
-[The MidoNet Blog](http://blog.midonet.org/) is part of our more formal or official channels to communicate with the outside world. As such, we follow some guidelines to keep it focused and relevant to even casual readers.
+[The MidoNet Blog](https://blog.midonet.org/) is part of our more formal or official channels to communicate with the outside world. As such, we follow some guidelines to keep it focused and relevant to even casual readers.
 
 Following, we have three sections about posting on The MidoNet Blog. The first covers the strict rules, that applies to all posts. Afterwards, we'll cover what kind of posts are welcome on the blog. Lastly, we'll show some examples of posts that do not belong on this blog but are welcome on PlanetMidoNet.
 
@@ -9,10 +9,10 @@ All posts to the MidoNet Blog:
  * Must only contain publicly accessible links and downloads must come in open formats.
  * Must follow our [[Code Of Conduct]].
 
-Furthermore, you're advised to select fitting tags for your post. Note that while all posts on The MidoNet Blog also go to [Planet MidoNet](http://planet.midonet.org/), only those tagged ''OpenStack'' also go to [Planet OpenStack](http://planet.openstack.org/). Do make use of this tag if it fits your post (i.e. it's relevant to OpenStack) but don't misuse it.
+Furthermore, you're advised to select fitting tags for your post. Note that while all posts on The MidoNet Blog also go to [Planet MidoNet](https://planet.midonet.org/), only those tagged ''OpenStack'' also go to [Planet OpenStack](https://planet.openstack.org/). Do make use of this tag if it fits your post (i.e. it's relevant to OpenStack) but don't misuse it.
 
 ## Topics for The MidoNet Blog
-The MidoNet Blog is the right place for the following kind of posts, if they are about MidoNet itself. While this list might not be conclusive, please discuss other ideas at the [[Community Council Meetings]] or on the [general mailing list](http://lists.midonet.org/listinfo/midonet) before posting.
+The MidoNet Blog is the right place for the following kind of posts, if they are about MidoNet itself. While this list might not be conclusive, please discuss other ideas at the [[Community Council Meetings]] or on the [general mailing list](https://lists.midonet.org/listinfo/midonet) before posting.
 
 * Newsletters
 * General Announcements

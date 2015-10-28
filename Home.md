@@ -1,4 +1,4 @@
-# Welcome to the [MidoNet](http://midonet.org/) Project Wiki.
+# Welcome to the [MidoNet](https://www.midonet.org/) Project Wiki.
 
 MidoNet is an open-source network virtualization platform for Infrastructure-as-a-Service (IaaS) clouds. MidoNet decouples your IaaS cloud from your network hardware, creating an intelligent software abstraction layer between your end hosts and your physical network. This network abstraction layer allows the cloud operator to move what has traditionally been hardware-based network appliances into a software-based multi-tenant virtual domain.
 

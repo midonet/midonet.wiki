@@ -6,18 +6,18 @@ If you really need to read this section, please go to [devstack project page](ht
 
 ## Motivation
 
-Historically, the way to install MidoNet from sources was [Midostack](http://github.com/midonet/midostack). Midostack is as flaky as Devstack is, but there is a lot of code that we have had to maintain without having enough people to be constantly looking at what's going on. We have made an effort to deprecate it and integrate it more with the [devstack](http://github.com/openstack-dev/devstack) project, now that it has a [plugin system](http://lists.openstack.org/pipermail/openstack-dev/2015-February/056257.html)
+Historically, the way to install MidoNet from sources was [Midostack](https://github.com/midonet/midostack). Midostack is as flaky as Devstack is, but there is a lot of code that we have had to maintain without having enough people to be constantly looking at what's going on. We have made an effort to deprecate it and integrate it more with the [devstack](https://github.com/openstack-dev/devstack) project, now that it has a [plugin system](http://lists.openstack.org/pipermail/openstack-dev/2015-February/056257.html)
 
 ## Devstack is not for everybody
 
-Devstack is a **development** tool to provide an integrated environment for all the OpenStack services based on sources. Since OpenStack does not provide nightly build packages, it is the best tool for a Continuous Integration framework for **developers** who need to stay synchronized with OpenStack upstream development. Let me highlight again: it is a **development** tool. The lack of current package-based integration deployment tools for MidoNet, it has forced us to use it as the only integration tool for CI jobs. But this is not its main purpose. We are trying to fill this gap with current  [arrakis](http://github.com/midonet/arrakis) project and even with the [midonet dockerfile](http://github.com/midonet/midonet-dockerfile) project. They both are not ready yet.
+Devstack is a **development** tool to provide an integrated environment for all the OpenStack services based on sources. Since OpenStack does not provide nightly build packages, it is the best tool for a Continuous Integration framework for **developers** who need to stay synchronized with OpenStack upstream development. Let me highlight again: it is a **development** tool. The lack of current package-based integration deployment tools for MidoNet, it has forced us to use it as the only integration tool for CI jobs. But this is not its main purpose. We are trying to fill this gap with current  [arrakis](https://github.com/midonet/arrakis) project and even with the [midonet dockerfile](https://github.com/midonet/midonet-dockerfile) project. They both are not ready yet.
 
 ## Clone Devstack
 
 To build MidoNet from sources using Devstack, first clone it:
 
 ```bash
- $ git clone http://github.com/openstack-dev/devstack
+ $ git clone https://github.com/openstack-dev/devstack
  $ cd devstack
 ```
 
@@ -33,7 +33,7 @@ Create a file named `local.conf` in the `devstack` directory with the following 
   Q_PLUGIN=midonet
 
   # Load the devstack plugin for midonet
-  enable_plugin networking-midonet http://github.com/openstack/networking-midonet.git
+  enable_plugin networking-midonet https://github.com/openstack/networking-midonet.git
 
   # Load the LBaaS driver for midonet
   enable_plugin neutron-lbaas https://git.openstack.org/openstack/neutron-lbaas

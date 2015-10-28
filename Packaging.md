@@ -240,4 +240,4 @@ No post-release definition and no need for it.
 
 ### Generate the packages
 
-Run the script `packaging/rpm/packaging_rpm.sh` in RedHat/CentOs or the script `packaging/deb/packaging_deb` in [networking-midonet](http://github.com/stackforge/networking-midonet) source code to generate the package.
+Run the script `packaging/rpm/packaging_rpm.sh` in RedHat/CentOs or the script `packaging/deb/packaging_deb` in [networking-midonet](https://github.com/stackforge/networking-midonet) source code to generate the package.

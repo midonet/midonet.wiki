@@ -1,6 +1,6 @@
 _Definition: A [planet](http://www.planetplanet.org/) is an awesome "river of news" feed reader. It downloads news feeds published by web sites and aggregates their content together into a single combined feed, latest news first._
 
-[Planet MidoNet](http://planet.midonet.org/) brings the thoughts of operators, developers and other contributors together in one place by aggregating their blogs.
+[Planet MidoNet](https://planet.midonet.org/) brings the thoughts of operators, developers and other contributors together in one place by aggregating their blogs.
 
 ## Adding your blog
 Adding your blog requires quite a few quite simple steps. We'll explain and reproduce the exact steps below. However, we assume you already got a GitHub and GerritHub account with your SSH key added. Remember your GitHub and GerritHub usernames, as you'll need them later on. Furthermore, we'll also expect you already installed git review. All of this is outlined in the [[Developer's Guide]].
@@ -46,7 +46,7 @@ git add images/github-username.jpg
 
 Next, edit `midonet.ini` with your favorite text editor (like vim or emacs) and add the following lines (comment out face if you don't provide a hackergotchi):
 ```
-[http://blog.example.com/~username/feed?category=midonet]
+[https://blog.example.com/~username/feed?category=midonet]
 name = Your Name
 face = github-username.jpg
 facewidth = 100

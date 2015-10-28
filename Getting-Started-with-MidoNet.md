@@ -8,7 +8,7 @@ MidoNet Quickstart enables you to start an all-in-one node OpenStack + MidoNet e
 
 Use the following command on an Ubuntu 14.04 environment to run the MidoNet Quickstart:
 `
-$ wget -qO- http://midonet.org/midonet-quickstart.sh | sudo bash
+$ curl -sL quickstart.midonet.org | sudo bash
 `
 This command will install a MidoNet 2015.01 with OpenStack Juno. It will give the instructions to log in into Horizon once finished.
 
@@ -42,13 +42,13 @@ This is the recommended way to install MidoNet for production, pre-production or
 
 To install MidoNet on Ubuntu, refer to the [Quick Start Guides](https://docs.midonet.org/).
 
-Those who would like to try out MidoNet on operating systems derived from RHEL or Fedora, such as CentOS, Scientific Linux and others may use the same procedure as that for RHEL, above, with the exceptions outlined here: [guide on RDO wiki](https://www.rdoproject.org/MidoNet_integration).
+Those who would like to try out MidoNet on operating systems derived from RHEL or Fedora, such as CentOS, Scientific Linux and others may use the same procedure as that for RHEL, above, with the exceptions outlined here: [guide on RDO wiki](https://www.rdoproject.org/networking/midonet-integration/).
 
 ### Building Packages Quickstart
 This quick start guide will install the necessary prerequisites and build dependencies needed for MidoNet, then build the project and all its modules. On an Ubuntu 14.04.2 LTS with 4 CPUs, 8Gb RAM and 40Gb Disk space, the time needed to build the Debian and RPM packages is roughly 7 minutes without tests. Note that the quality of internet connection and availability of resources needed from the internet can effect this value. To install protobuf takes roughly 5 minutes.
 ```
  ~$ sudo apt-get install git -y
- ~$ git clone http://github.com/midonet/midonet
+ ~$ git clone https://github.com/midonet/midonet
 
  ~$ echo | sudo add-apt-repository ppa:openjdk-r/ppa
  ~$ sudo apt-get update
