@@ -28,19 +28,19 @@ Time                                  | Duration | Speaker                      
 At&nbsp;09:00&nbsp;AM                 |          |                                                     | Doors Open
 09:00&nbsp;AM<br>-&nbsp;09:45&nbsp;AM | 45 min   |                                                     | Registration & Breakfast
 09:45&nbsp;AM<br>-&nbsp;10:00&nbsp;AM | 15 min   | Sandro Mathys<br>(Midokura)                         | Welcome & Agenda
-10:00&nbsp;AM<br>-&nbsp;10:30&nbsp;AM | 30 min   | Dan Mihai Dumitriu<br>(Midokura)                    | Keynote: A Brief History of MidoNet
-10:30&nbsp;AM<br>-&nbsp;11:00&nbsp;AM | 30 min   | JF Joly<br>(Midokura)                               | MidoNet Vision & Roadmap
+10:00&nbsp;AM<br>-&nbsp;10:30&nbsp;AM | 30 min   | Dan Mihai Dumitriu<br>(Midokura)                    | Keynote: [A Brief History of MidoNet](http://www.slideshare.net/MidoNet/a-brief-history-of-midonet)
+10:30&nbsp;AM<br>-&nbsp;11:00&nbsp;AM | 30 min   | JF Joly<br>(Midokura)                               | [MidoNet Vision & Roadmap](http://www.slideshare.net/MidoNet/midonet-vision-roadmap)
 11:00&nbsp;AM<br>-&nbsp;11:30&nbsp;AM | 30 min   | Cody Herriges<br>(Puppetlabs)                       | Our Journey to OpenStack with MidoNet
-11:30&nbsp;AM<br>-&nbsp;12:00&nbsp;PM | 30 min   | Chris Janiszewski<br>(Red Hat)                      | Walk Through a Software Defined Everything PoC<br>(featuring MidoNet & Ceph)
+11:30&nbsp;AM<br>-&nbsp;12:00&nbsp;PM | 30 min   | Chris Janiszewski<br>(Red Hat)                      | [Walk Through a Software Defined Everything PoC](http://www.slideshare.net/MidoNet/walk-through-a-software-defined-everything-poc-54957338)<br>(featuring MidoNet & Ceph)
 12:00&nbsp;PM<br>-&nbsp;01:30&nbsp;PM | 90 min   |                                                     | Networking Lunch
 01:30&nbsp;PM<br>-&nbsp;02:00&nbsp;PM | 30 min   | Toni Segura (Midokura) &<br>Carmela Rubinos (Midokura) | Puppet, and Fuel, and Juju, and RDO Manager! Oh, my!
-02:00&nbsp;PM<br>-&nbsp;02:30&nbsp;PM | 30 min   | Taku Fukushima<br>(Midokura)                        | Container Orchestration Integration:<br>OpenStack Kuryr & Apache Mesos
-02:30&nbsp;PM<br>-&nbsp;03:00&nbsp;PM | 30 min   | Samir Ibradzic<br>(Midokura)                        | Operations Experience
-03:00&nbsp;PM<br>-&nbsp;03:30&nbsp;PM | 30 min   | Tomoe Sugihara<br>(Midokura)                        | Testing MidoNet
+02:00&nbsp;PM<br>-&nbsp;02:30&nbsp;PM | 30 min   | Taku Fukushima<br>(Midokura)                        | [Container Orchestration Integration](http://www.slideshare.net/MidoNet/container-orchestration-integration-openstack-kuryr-apache-mesos):<br>[OpenStack Kuryr & Apache Mesos](http://www.slideshare.net/MidoNet/container-orchestration-integration-openstack-kuryr-apache-mesos)
+02:30&nbsp;PM<br>-&nbsp;03:00&nbsp;PM | 30 min   | Samir Ibradzic<br>(Midokura)                        | [Operations Experience](http://www.slideshare.net/MidoNet/operations-experience)
+03:00&nbsp;PM<br>-&nbsp;03:30&nbsp;PM | 30 min   | Tomoe Sugihara<br>(Midokura)                        | [Testing MidoNet](http://www.slideshare.net/MidoNet/testing-midonet)
 03:30&nbsp;PM<br>-&nbsp;04:00&nbsp;PM | 30 min   |                                                     | Coffee Break
-04:00&nbsp;PM<br>-&nbsp;05:00&nbsp;PM | 60 min   | Pino de Candia<br>(Midokura)                        | Technical Deep Dive into MidoNet (incl. SDN, NFV, etc.)
+04:00&nbsp;PM<br>-&nbsp;05:00&nbsp;PM | 60 min   | Pino de Candia<br>(Midokura)                        | [Technical Deep Dive into MidoNet](http://www.slideshare.net/MidoNet/technical-deep-dive-into-midonet) (incl. SDN, NFV, etc.)
 05:00&nbsp;PM<br>-&nbsp;05:30&nbsp;PM | 30 min   | Mike Ford<br>(Midokura)                             | Troubleshooting MidoNet
-05:30&nbsp;PM<br>-&nbsp;06:00&nbsp;PM | 30 min   | Sandro Mathys<br>(Midokura)                         | MidoNet Community
+05:30&nbsp;PM<br>-&nbsp;06:00&nbsp;PM | 30 min   | Sandro Mathys<br>(Midokura)                         | [MidoNet Community Web Resources](http://www.slideshare.net/MidoNet/midonet-community-web-resources-54957136)
 06:00&nbsp;PM<br>-&nbsp;07:00&nbsp;PM | 60 min   | Networking Reception                                | 
 ## Location
 The presentations and mini-training both have their own location, about 15 minutes walking distance from each other.
