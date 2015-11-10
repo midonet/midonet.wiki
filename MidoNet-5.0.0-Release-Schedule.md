@@ -27,6 +27,20 @@ URL of the repositories:
 | midonet-api                   | 5.0.0               | 2015.06-1.0            |
 | python-neutron-plugin-midonet | 2015.1.0            | 2015.1.0-1             |
 
+## Recommended platforms
+| Operating System | OpenStack | MidoNet         |
+|:-----------------|:----------|:----------------|
+| Ubuntu 14.04 LTS | Kilo      | MidoNet 5.0.0   |
+| CentOS 7         | Kilo      | MidoNet 5.0.0   |
+| Ubuntu 14.04 LTS | Liberty   | MidoNet 5.0.0   |
+| CentOS 7         | Liberty   | MidoNet 5.0.0   |
+
+Those are the platform that were tested; MidoNet might work with other distributions or Openstack versions, we would love to hear your experience.
+
+## Upgrade path
+At time of release, there is no upgrade path from 2015.06 ; a fresh install is recommended.
+
+An upgrade tool is covered in MNA-199 and MNA-48.
 
 ## Feature list
 
@@ -83,6 +97,15 @@ It is now possible to use Neutron LBaaS reference implementation (HAproxy in Kil
 
 ### Others
 See the [full list](https://midonet.atlassian.net/projects/MNA/versions/11200) of New Features and Bug fixes in Jira.
+
+## Known issues
+
+### MNA-60x
+**Ref:**  [MNA-60x](https://midonet.atlassian.net/browse/MNA-60X)
+
+**Symptoms:**  
+
+**Conditions:**  
 
 ## Milestones
 | Date               | Milestone   |
