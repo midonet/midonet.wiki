@@ -26,6 +26,7 @@ URL of the repositories:
 | midolman                      | 5.0.0               | 2015.06-1.0            |
 | midonet-api                   | 5.0.0               | 2015.06-1.0            |
 | python-neutron-plugin-midonet | 2015.1.0            | 2015.1.0-1             |
+| java                          | 1.8                 | 1.8                    |
 
 ## Recommended platforms
 | Operating System | OpenStack | MidoNet         |
