@@ -1,6 +1,33 @@
 ## Status
 **This version is not released.**
 
+**This page is a Work In Progress.**
+
+## Overview of the release
+This is the fifth release of the MidoNet project.
+Many improvements and features are included in this release, see the details in the Features section of the release notes. 
+
+## Code packages
+
+URL of the repositories:
+* MidoNet : http://repo.midonet.org/midonet/v5.0.0/
+* OpenStack MidoNet plugin 
+  * Kilo : http://repo.midonet.org/openstack-kilo/
+  * Liberty : http://repo.midonet.org/openstack-liberty/
+* Misc : http://repo.midonet.org/misc/
+
+
+| Package                       | Version (Ubuntu)    | Version (Red Hat)      |
+|:------------------------------|:--------------------|:-----------------------|
+| python-midonetclient          | 5.0.0               | 2015.06-1              |
+| quagga                        | 0.99.23.1-0midokura | quagga-0.99.22.4-4.el7 |
+| zkdump                        | 1.03                | 1.03-1                 |
+| zookeeper                     | 3.4.5+dfsg-1        | 3.4.5-1                |
+| midolman                      | 5.0.0               | 2015.06-1.0            |
+| midonet-api                   | 5.0.0               | 2015.06-1.0            |
+| python-neutron-plugin-midonet | 2015.1.0            | 2015.1.0-1             |
+
+
 ## Feature list
 
 ### Allowed Address Pairs and Port Security
@@ -60,5 +87,6 @@ See the [full list](https://midonet.atlassian.net/projects/MNA/versions/11200) o
 ## Milestones
 | Date               | Milestone   |
 |:-------------------|:------------|
-| September 18, 2015 | Code Freeze |
-| October 23, 2015 | Release     |
+| September 18, 2015 | Feature Freeze |
+| October 14, 2015 | Code Freeze
+| November 13, 2015 | Release     |
