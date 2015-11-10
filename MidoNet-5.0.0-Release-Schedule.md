@@ -9,6 +9,8 @@ Many improvements and features are included in this release, see the details in 
 
 ## Code packages
 
+**Important Note: MidoNet now depends on Java 8.**
+
 URL of the repositories:
 * MidoNet : http://repo.midonet.org/midonet/v5.0.0/
 * OpenStack MidoNet plugin 
@@ -19,14 +21,15 @@ URL of the repositories:
 
 | Package                       | Version (Ubuntu)    | Version (Red Hat)      |
 |:------------------------------|:--------------------|:-----------------------|
-| python-midonetclient          | 5.0.0               | 2015.06-1              |
+| python-midonetclient          | 5.0.0               | 5.0.0                  |
 | quagga                        | 0.99.23.1-0midokura | quagga-0.99.22.4-4.el7 |
 | zkdump                        | 1.03                | 1.03-1                 |
 | zookeeper                     | 3.4.5+dfsg-1        | 3.4.5-1                |
-| midolman                      | 5.0.0               | 2015.06-1.0            |
-| midonet-api                   | 5.0.0               | 2015.06-1.0            |
+| midolman                      | 5.0.0               | 5.0.0                  |
+| midonet-api                   | 5.0.0               | 5.0.0                  |
 | python-neutron-plugin-midonet | 2015.1.0            | 2015.1.0-1             |
-| java                          | 1.8                 | 1.8                    |
+| zulu-8                        | 8.9.0.4             | -
+| java                          | -                   | 1.8                    |
 
 ## Recommended platforms
 | Operating System | OpenStack | MidoNet         |
