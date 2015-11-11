@@ -44,7 +44,7 @@ Those are the platform that were tested; MidoNet might work with other distribut
 ## Upgrade path
 At time of release, there is no upgrade path from 2015.06 ; a fresh install is recommended.
 
-An upgrade tool is covered in MNA-199 and MNA-48.
+An upgrade tool is worked on as part of MNA-199 and MNA-48.
 
 ## Feature list
 
