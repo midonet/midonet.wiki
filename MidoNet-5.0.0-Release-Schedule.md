@@ -12,11 +12,11 @@ Many improvements and features are included in this release, see the details in 
 **Important Note: MidoNet now depends on Java 8.**
 
 URL of the repositories:
-* MidoNet : http://repo.midonet.org/midonet/v5.0.0/
+* MidoNet : http://builds.midonet.org/midonet-5/
 * OpenStack MidoNet plugin 
-  * Kilo : http://repo.midonet.org/openstack-kilo/
-  * Liberty : http://repo.midonet.org/openstack-liberty/
-* Misc : http://repo.midonet.org/misc/
+  * Kilo : http://builds.midonet.org/openstack-kilo/
+  * Liberty : http://builds.midonet.org/openstack-liberty/
+  * Misc : http://builds.midonet.org/misc/
 
 
 | Package                       | Version (Ubuntu)    | Version (Red Hat)      |
