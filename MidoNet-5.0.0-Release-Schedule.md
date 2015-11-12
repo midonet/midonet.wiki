@@ -1,11 +1,8 @@
 ## Status
-**This version is not released.**
-
-**This page is a Work In Progress.**
 
 ## Overview of the release
 This is the fifth release of the MidoNet project.
-Many improvements and features are included in this release, see the details in the Features section of the release notes. 
+The focus of this release is on network services as well as usability; many improvements and features are included, see the details in the Features section of the release notes. 
 
 ## Code packages
 
@@ -90,9 +87,9 @@ For redundancy, a user wants to configure multiple BGP sessions for one virtual 
 ### Embedded metadata service provided by MidoNet host agent
 Reference: [MNA-61](https://midonet.atlassian.net/browse/MNA-61)
 
-Currently, DHCP agent is used as the metadata server proxy. This is the last agent that MidoNet depends on, and the presence of the agent complicates deployment, especially setting up HA. This epic is to remove the need for this agent in our deployment to provide metadata service.
+Previously, DHCP agent was used as the metadata server proxy. This is the last agent that MidoNet depended on, and the presence of the agent complicated deployment, especially setting up HA. This features removes the need for this agent in MidoNet deployment to provide metadata service.
 
-All MN Agents (on any compute) will be able to proxy Metadata requests to Nova and back to the requesting VMs.
+All MN Agents (on any compute) are able to proxy Metadata requests to Nova and back to the requesting VMs.
 
 ### Neutron LBaaS reference implementation
 Reference: [MNA-725](https://midonet.atlassian.net/browse/MNA-725)
@@ -106,8 +103,8 @@ See the [full list](https://midonet.atlassian.net/projects/MNA/versions/11200) o
 See the [list of open bugs](https://midonet.atlassian.net/issues/?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20%28%22In%20Progress%22%2C%20Reopened%2C%20Proposed%2C%20Blocked%2C%20%22User%20Verification%22%2C%20%22Waiting%20For%20Reporter%22%29%20AND%20priority%20in%20%28Critical%2C%20Major%29%20AND%20affectedVersion%20%3D%205.0.0) in Jira.
 
 ## Milestones
-| Date               | Milestone   |
-|:-------------------|:------------|
+| Date               | Milestone      |
+|:-------------------|:---------------|
 | September 18, 2015 | Feature Freeze |
-| October 14, 2015 | Code Freeze
-| November 13, 2015 | Release     |
+| October 14, 2015   | Code Freeze    |
+| November 13, 2015  | Release        |
