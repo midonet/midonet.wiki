@@ -28,7 +28,7 @@ URL of the repositories:
 | midolman                      | 5.0.0               | 5.0.0-0.1              |
 | midonet-api                   | 5.0.0               | 5.0.0-0.1              |
 | python-neutron-plugin-midonet | 2015.1.0            | 2015.1.0-1             |
-| zulu-8                        | 8.9.0.4             | -                      |
+| openjdk-8-jre-headless        | 8u45-b14-1~14.04    | -                      |
 | java-1.8.0-openjdk-headless   | -                   | 1.8.0.65-2.b17.el7_1   |
 
 ## Recommended platforms
