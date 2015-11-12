@@ -2,6 +2,7 @@
 
 ## Overview of the release
 This is the fifth release of the MidoNet project.
+
 The focus of this release is on network services as well as usability; many improvements and features are included, see the details in the Features section of the release notes. 
 
 ## Code packages
