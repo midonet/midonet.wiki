@@ -46,12 +46,10 @@ An upgrade tool is worked on as part of MNA-199 and MNA-48.
 
 ## Feature list
 
-### Allowed Address Pairs and Port Security
+### Allowed Address Pairs
 Reference: [MNA-412](https://midonet.atlassian.net/browse/MNA-412)
 
 Allowed address pairs is an API to configure which IP/MAC addresses a VM can receive/send traffic for. This is needed by VRRH/HSRP type protocols. By default Neutron only allows a VM to send/receive traffic for 1 MAC, 1 IPv4 and 2 IPv6 (link-local and subnet address).
-
-Port security is an API that allows turning off all IP anti-spoofing protection and Security Groups for a VM. This is needed when a VM acts as a Router because it will be forwarding traffic for arbitrary IP addresses and L4 ports.
 
 ### Extra Routes
 Reference: [MNA-718](https://midonet.atlassian.net/browse/MNA-718)
@@ -91,6 +89,12 @@ All MN Agents (on any compute) are able to proxy Metadata requests to Nova and b
 Reference: [MNA-725](https://midonet.atlassian.net/browse/MNA-725)
 
 It is now possible to use Neutron LBaaS reference implementation (HAproxy in Kilo) instead of MidoNet native Load Balancer.
+
+### Port security
+Reference: [MNA-412](https://midonet.atlassian.net/browse/MNA-412)
+
+**This will be available with the next version of the MidoNet plugin for Openstack** 
+Port security is an API that allows turning off all IP anti-spoofing protection and Security Groups for a VM. This is needed when a VM acts as a Router because it will be forwarding traffic for arbitrary IP addresses and L4 ports.
 
 ### FWaaS
 Reference: [MNA-55](https://midonet.atlassian.net/browse/MNA-55)
