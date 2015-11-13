@@ -94,12 +94,14 @@ It is now possible to use Neutron LBaaS reference implementation (HAproxy in Kil
 Reference: [MNA-412](https://midonet.atlassian.net/browse/MNA-412)
 
 **This will be available with the next version of the MidoNet plugin for Openstack** 
+
 Port security is an API that allows turning off all IP anti-spoofing protection and Security Groups for a VM. This is needed when a VM acts as a Router because it will be forwarding traffic for arbitrary IP addresses and L4 ports.
 
 ### FWaaS
 Reference: [MNA-55](https://midonet.atlassian.net/browse/MNA-55)
 
 **This will be available with the next version of the MidoNet plugin for Openstack** 
+
 Neutron FWaaS is a tenant-facing API to configure FW Policy (set of ACCEPT/DROP rules) and attach FW instances to Tenant Routers. The router-level Firewall is another layer of security managed by the Tenant Admin, on top of that provided by Security Groups (often managed by Tenant Users).
 
 ### Others
