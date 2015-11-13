@@ -75,11 +75,6 @@ The mirror can be applied on input or output.
 Multiple mirrors can be added to the same device.
 
 
-### FWaaS
-Reference: [MNA-55](https://midonet.atlassian.net/browse/MNA-55)
-
-Neutron FWaaS is a tenant-facing API to configure FW Policy (set of ACCEPT/DROP rules) and attach FW instances to Tenant Routers. The router-level Firewall is another layer of security managed by the Tenant Admin, on top of that provided by Security Groups (often managed by Tenant Users).
-
 ### Multiple BGP sessions
 Reference: [MNA-494](https://midonet.atlassian.net/browse/MNA-494)
 
@@ -96,6 +91,12 @@ All MN Agents (on any compute) are able to proxy Metadata requests to Nova and b
 Reference: [MNA-725](https://midonet.atlassian.net/browse/MNA-725)
 
 It is now possible to use Neutron LBaaS reference implementation (HAproxy in Kilo) instead of MidoNet native Load Balancer.
+
+### FWaaS
+Reference: [MNA-55](https://midonet.atlassian.net/browse/MNA-55)
+
+**This will be available with the next version of the MidoNet plugin for Openstack** 
+Neutron FWaaS is a tenant-facing API to configure FW Policy (set of ACCEPT/DROP rules) and attach FW instances to Tenant Routers. The router-level Firewall is another layer of security managed by the Tenant Admin, on top of that provided by Security Groups (often managed by Tenant Users).
 
 ### Others
 See the [full list](https://midonet.atlassian.net/projects/MNA/versions/11200) of New Features and Bug fixes in Jira.
