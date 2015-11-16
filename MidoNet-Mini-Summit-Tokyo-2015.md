@@ -1,5 +1,7 @@
 # MidoDay Tokyo 2015
 
+**This event is over, but you can find the slides in the schedule below, as well as the recorded sessions on our [YouTube channel](https://www.youtube.com/playlist?list=PL6z42phaZggIVwq496fq5RaSO5vthfed7).**
+
 Heads-up: this event has been renamed from MidoNet Mini-Summit to MidoDay Tokyo 2015. To preserve the URL, the page title was not changed while everything else was.
 
 ## Introduction
