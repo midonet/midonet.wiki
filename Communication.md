@@ -1,24 +1,33 @@
 **Please, make also sure to read our [[Code of Conduct]] that we ask everyone to follow when communicating or otherwise dealing with others.**
 
-## Mailing Lists and Slack Chat
+## Mailing Lists and Chat
+
+We use three different media for the majority of our communication:
+* Mailing Lists
+* Slack Chat
+* IRC Chat
 
 ### Slack Registration
 Please [sign up](https://slack.midonet.org/) before joining any channels on [MidoNet Slack](https://midonet.slack.com/).
 
 ### General
-This list and channel are to discuss issues that are pertinent to the MidoNet project that don't belong in the midonet-dev or midonet-user lists. Items such as marketing, governance, and project direction belong on the general list/channel.
-* Mailing List: [Subscription](https://lists.midonet.org/listinfo/midonet) & [Archives](https://lists.midonet.org/pipermail/midonet)
+This list and channels are to discuss issues that are pertinent to the MidoNet project that don't belong in the development or users channels.
+* Mailing List: midonet - [Subscription](https://lists.midonet.org/listinfo/midonet) & [Archives](https://lists.midonet.org/pipermail/midonet)
 * Slack Channel: [#general](https://midonet.slack.com/messages/general/)
+* IRC Channel: [#midonet on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet)
 
-### Development
-This list and channel are for developers of MidoNet to discuss development issues and the roadmap.
-* Mailing List: [Subscription](https://lists.midonet.org/listinfo/midonet-dev) & [Archives](https://lists.midonet.org/pipermail/midonet-dev)
-* Slack Channel: [#developers](https://midonet.slack.com/messages/developers/)
+### Development / Technical
+This list and channel are for developers of MidoNet to discuss development and other technical matters.
+* Mailing List: openstack-dev, use the [midonet] tag in the subject line - [Subscription](http://lists.openstack.org/cgi-bin/mailman/listinfo/openstack-dev) & [Archives](http://lists.openstack.org/pipermail/openstack-dev/)
+* IRC Channel: [#midonet-dev on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet-dev)
 
-### User
-This list and channel are for users of MidoNet to discuss user-related issues.
-* Mailing List: [Subscription](https://lists.midonet.org/listinfo/midonet-user) & [Archives](https://lists.midonet.org/pipermail/midonet-user)
+### Users / Operators
+This list and channels are for users/operators of MidoNet to discuss user-related issues.
+* Mailing List: midonet-user - [Subscription](https://lists.midonet.org/listinfo/midonet-user) & [Archives](https://lists.midonet.org/pipermail/midonet-user)
 * Slack Channel: [#operators](https://midonet.slack.com/messages/operators/)
+* IRC Channel: [#midonet on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet)
 
-### Others
-Once you joined Slack, you can find more channels on the left side, examples are [#meetings](https://midonet.slack.com/messages/meetings/), [#containers](https://midonet.slack.com/messages/containers/) and [#security](https://midonet.slack.com/messages/security/) among others.
+### Meetings
+All meetings, unless announced otherwise, take place on IRC.
+* Regular meetings: [OpenStack meeting channels](https://wiki.openstack.org/wiki/Meetings)
+* Other meetings: [#midonet-dev on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet-dev)
