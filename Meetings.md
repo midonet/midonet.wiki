@@ -1,3 +1,8 @@
+# **_Heads-up: Our project is currently undergoing organizational changes and the information below is outdated!_**
+All meetings have been cancelled, and new ones are currently being proposed/discussed.
+
+***
+
 **All our regular meetings happen in [[#meetings on Slack|Communication#mailing-lists-and-slack-chat]].**
 
 ## Community Council
