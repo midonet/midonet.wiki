@@ -1,4 +1,8 @@
-# 
+# **_Heads-up: Our project is currently undergoing organizational changes and the information below is outdated!_**
+All meetings have been cancelled, and new ones are currently being proposed/discussed.
+
+***
+ 
 The community council consists of everyone interested in fostering the MidoNet community and taking part in the decision making, until a more formal governance body is established eventually. People wishing to participate are well advised to subscribe to the [[general mailing list and join the #meetings channel on Slack|Communication#mailing-lists-and-slack-chat]].
 
 ## Discussions and Decision Making
