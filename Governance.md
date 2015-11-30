@@ -1,4 +1,4 @@
-# **_Heads-up: the information below is partially outdated as we're transitioning to a new model_**
+# **_Heads-up: Our project is currently undergoing organizational changes and the information below is partially outdated!_**
 
 ***
 
