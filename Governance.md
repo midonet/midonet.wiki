@@ -1,3 +1,7 @@
+# **_Heads-up: the information below is partially outdated as we're transitioning to a new model_**
+
+***
+
 As a young project, we feel formal governance bodies would currently add too much unnecessary, and therefore unwanted, bureaucracy. Instead, we rely on mailing list discussion and weekly chat meetings that are open to everyone. There, we hear out everyone's arguments and try to reach a consensus or at least find a vast majority for a single option.
 
 Note, that decisions can be made on either the mailing list or a chat meeting, as the involved parties (or topic owners) see fit.
