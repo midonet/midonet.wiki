@@ -1,3 +1,8 @@
+# **_Heads-up: Our project is currently undergoing organizational changes and the information below is outdated!_**
+All meetings have been cancelled, and new ones are currently being proposed/discussed.
+
+***
+
 * When: Tuesdays, alternating between 0700 and 1500 UTC, duration 60 minutes
 * Where: [[#meetings on Slack|Communication#mailing-lists-and-slack-chat]]
 * Who: Everyone interested in MidoNet Deployment Tools: Puppet, JuJu, Ansible, Fuel.
