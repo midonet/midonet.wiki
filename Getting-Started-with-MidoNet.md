@@ -95,7 +95,7 @@ Before you can start playing around with MidoNet, log in to the OpenStack dashbo
 
 For detailed procedures refer to the OPENSTACK ADMIN USER GUIDE:
 
-http://docs.openstack.org/user-guide-admin/content/openstack_user_guide.html
+http://docs.openstack.org/user-guide-admin/index.html
 
 Note: All the examples provided here require access to the MidoNet CLI.
 
