@@ -2,7 +2,7 @@
 
 ## Mailing Lists and Chat
 
-We use three different media for the majority of our communication:
+We use three different kinds of media for the majority of our communication:
 * Mailing Lists
 * Slack Chat
 * IRC Chat
