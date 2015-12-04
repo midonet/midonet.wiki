@@ -19,7 +19,7 @@ This list and channels are to discuss issues that are pertinent to the MidoNet p
 ### Development / Technical
 This list and channel are for developers of MidoNet to discuss development and other technical matters.
 * Mailing List: openstack-dev, use the [midonet] tag in the subject line - [Subscription](http://lists.openstack.org/cgi-bin/mailman/listinfo/openstack-dev) & [Archives](http://lists.openstack.org/pipermail/openstack-dev/)
-* IRC Channel: [#midonet-dev on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet-dev)
+* IRC Channel: [#midonet on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet)
 
 ### Users / Operators
 This list and channels are for users/operators of MidoNet to discuss user-related issues.
