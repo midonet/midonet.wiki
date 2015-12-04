@@ -30,4 +30,4 @@ This list and channels are for users/operators of MidoNet to discuss user-relate
 ### Meetings
 All meetings, unless announced otherwise, take place on IRC.
 * Regular meetings: [OpenStack meeting channels](https://wiki.openstack.org/wiki/Meetings)
-* Other meetings: [#midonet-dev on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet-dev)
+* Other meetings: [#midonet on freenode](https://kiwiirc.com/client/irc.freenode.net/midonet)
