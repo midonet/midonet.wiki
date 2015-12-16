@@ -2834,9 +2834,8 @@ yamamoto [4:41 PM]
 yes
 
 yamamoto [4:42 PM]
-```-e git://git.openstack.org/openstack/neutron-fwaas.git@master#egg=neutron-fwaas
+-e git://git.openstack.org/openstack/neutron-fwaas.git@master#egg=neutron-fwaas
 -e git://git.openstack.org/openstack/neutron-lbaas.git@master#egg=neutron-lbaas
-```
 
 ryu [4:42 PM] 
 cool, so i think this is a packaging-specific task
