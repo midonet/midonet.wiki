@@ -4,3 +4,4 @@ There's different methods to install MidoNet for different purposes. The followi
 * [[Install OpenStack all-in-one node|OpenStack All in One]]
 * [[Install with Devstack|Devstack]]
 * [[Install with Ansible|Ansible]]
+* [[MidoNet Juju Charms Bundle Install]]
