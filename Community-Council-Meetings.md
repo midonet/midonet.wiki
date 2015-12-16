@@ -19,7 +19,7 @@ The community council currently meets **every Tuesday** in **[[#meetings on Slac
 The meetings are also scheduled in the [[meetings calendar|Meetings#calendar]].
 
 ### Past Meetings
-* 2015-09-01 / #14: [[Agenda|Community Council Meetings-09-01]] (_cancelled_)
+* 2015-09-01 / #14: [[Agenda|Community Council Meetings#2015-09-01]] (_cancelled_)
 * 2015-08-25 / #13: [[Agenda|Community Council Meetings#2015-08-25]] (_cancelled_)
 * 2015-08-18: (_cancelled_)
 * 2015-08-11: (_cancelled_)
