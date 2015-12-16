@@ -1560,8 +1560,7 @@ let's just follow what's stated in launchpad
 
 ryu [4:58 PM]
 Medium here means
-```Fix when convenient, or schedule to fix later.
-```
+Fix when convenient, or schedule to fix later.
 
 irenab [4:58 PM] 
 +1
