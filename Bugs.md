@@ -1,9 +1,5 @@
 All of the MidoNet projects maintain their bugs in JIRA:
-
-* [MidoNet Agent and MidoNet API Bugs](https://midonet.atlassian.net/secure/Dashboard.jspa)
-* [MidoNet Client Bugs](https://midonet.atlassian.net/secure/Dashboard.jspa)
-* [Neutron Plugin Bugs](https://midonet.atlassian.net/secure/Dashboard.jspa)
-* [Midostack Bugs](https://midonet.atlassian.net/secure/Dashboard.jspa)
+* [List of Projects in MidoNet JIRA](https://midonet.atlassian.net/secure/BrowseProjects.jspa?selectedCategory=all&selectedProjectType=all)
 
 ## Reporting a Bug
 Before reporting a bug, browse through JIRA to make sure it has not been submitted already.
