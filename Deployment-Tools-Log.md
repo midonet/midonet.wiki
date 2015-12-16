@@ -1959,10 +1959,9 @@ toni [9:43 AM]
 and submit
 
 toni [9:43 AM]
-```2015-08-18 00:20:05 INFO host-relation-joined ^[[1;31mError: /Stage[main]/Main/Apt::Key[key]/Apt_key[key]/ensure: change from absent to present failed: Execution of '/usr/bin/apt-key adv --keyserver keyserver.ubuntu.com --recv-keys BC4E4E90DDA81C21396081CC67B38D3A054314CD' returned 2: Executing: gpg --ignore-time-conflict --no-options --no-default-keyring --homedir /tmp/tmp.uUB8Gpxllk --no-auto-check-trustdb --trust-model always --keyring /etc/apt/trusted.gpg --primary-keyring /etc/apt/trusted.gpg --keyserver keyserver.ubuntu.com --recv-keys BC4E4E90DDA81C21396081CC67B38D3A054314CD
+2015-08-18 00:20:05 INFO host-relation-joined ^[[1;31mError: /Stage[main]/Main/Apt::Key[key]/Apt_key[key]/ensure: change from absent to present failed: Execution of '/usr/bin/apt-key adv --keyserver keyserver.ubuntu.com --recv-keys BC4E4E90DDA81C21396081CC67B38D3A054314CD' returned 2: Executing: gpg --ignore-time-conflict --no-options --no-default-keyring --homedir /tmp/tmp.uUB8Gpxllk --no-auto-check-trustdb --trust-model always --keyring /etc/apt/trusted.gpg --primary-keyring /etc/apt/trusted.gpg --keyserver keyserver.ubuntu.com --recv-keys BC4E4E90DDA81C21396081CC67B38D3A054314CD
 2015-08-18 00:20:05 INFO host-relation-joined gpg: requesting key 054314CD from hkp server keyserver.ubuntu.com
 2015-08-18 00:20:05 INFO host-relation-joined ?: keyserver.ubuntu.com: Connection refused
-```
 
 devvesa [9:44 AM] 
 Oh, but that does not seem a puppet-midonet error, right? (edited)
