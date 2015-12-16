@@ -1,4 +1,4 @@
-Minimal bundle bundle-midonet-openstack-base.yaml installs OpenStack Kilo and Midonet 2015-06 using the following charms:
+Minimal bundle bundle-midonet-openstack-base.yaml installs OpenStack Kilo and MidoNet 2015-06 using the following charms:
 
 1. neutron-agents-midonet
 1. midonet-agent
