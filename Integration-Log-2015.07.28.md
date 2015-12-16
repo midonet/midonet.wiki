@@ -1,12 +1,13 @@
+## 2015-07-28
 ```
 hello everyone
 
 ryu [4:05 PM]
 the agenda is the same as two weeks ago:  
-```Kilo/Port Security
+Kilo/Port Security
 ML2/Liberty
 Tap-as-a-Service
-Distributed metadata service```
+Distributed metadata service
 
 ryu [4:06 PM]
 also we should discuss `Liberty development`

@@ -17,12 +17,12 @@ _The information below is for archive purposes only. See [[Meetings]] for curren
 * FWaaS
 
 ## Previous Meetings' Logs
-* [[2015.10.20|Integration Log 2015.10.20]]
-* [[2015.10.06|Integration Log 2015.10.06]]
-* [[2015.09.08|Integration Log 2015.09.08]]
-* [[2015.08.25|Integration Log 2015.08.25]]
-* [[2015.08.11|Integration Log 2015.08.11]]
-* [[2015.07.28|Integration Log 2015.07.28]]
-* [[2015.07.14|Integration Log 2015.07.14]]
-* [[2015.06.30|Integration Log 2015.06.30]]
-* [[2015.06.16|Integration Log 2015.06.16]]
+* [[2015.10.20|Integration Log#2015-10-20]]
+* [[2015.10.06|Integration Log#2015-10-06]]
+* [[2015.09.08|Integration Log#2015-09-08]]
+* [[2015.08.25|Integration Log#2015-08-25]]
+* [[2015.08.11|Integration Log#2015-08-11]]
+* [[2015.07.28|Integration Log#2015-07-28]]
+* [[2015.07.14|Integration Log#2015-07-14]]
+* [[2015.06.30|Integration Log#2015-06-30]]
+* [[2015.06.16|Integration Log#2015-06-16]]
