@@ -7,7 +7,6 @@ The MidoNet software distribution is divided into three projects:
 * OpenStack plugin integration, which makes OpenStack a MidoNet north-bound API
 * Python client library and CLI. This project provides a python API to talk to the MidoNet REST API service. It also provides a CLI to configure MidoNet.
 * MidoNet Core, which implements the virtual network
-* [MidoStack](https://github.com/midonet/midostack/blob/master/README.md)
 
 ## OpenStack Integration
 MidoNet integrates into OpenStack by being a Neutron plugin.  This plugin turns requests made by OpenStack for network services to the vNICs into calls to MidoNet's client interface which attach and manage MidoNet traffic using those vNICs' taps as the entry/exit point for the traffic.
