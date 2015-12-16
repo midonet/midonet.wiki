@@ -2,8 +2,8 @@
 
 The first thing a developer should do is to create a Launchpad account and sign the OpenStack CLA.  Follow the instructions in the [OpenStack's developer's guide] (http://docs.openstack.org/infra/manual/developers.html#account-setup).
 
-## Mailing Lists and Chat (Slack)
-[[Mailing lists and Slack chat channels|Communication]] are good ways to ask questions about MidoNet and to get to know others in the community.
+## Mailing Lists and IRC
+[[Mailing lists and IRC channels|Communication]] are good ways to ask questions about MidoNet and to get to know others in the community.
 
 ## Reporting or Fixing a Bug
 
