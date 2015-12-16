@@ -21,13 +21,13 @@ Tuesday 29/9/2015 at 7:00 UTC (16:00 JST, 9:00 CEST, 00:00 PDT)
 
 ## Previous Meeting Logs
 
-* [[2015.08.25|#2015-08-25]]
-* [[2015.08.18|#2015-08-18]]
-* [[2015.07.28|#2015-07-28]]
-* [[2015.07.21|#2015-07-21]]
-* [[2015.07.07|#2015-07-07]]
-* [[2015.06.30|#2015-06-30]]
-* [[2015.06.23|#2015-06-23]]
+* [[2015.08.25|Deployment Tools Meetings#2015-08-25]]
+* [[2015.08.18|Deployment Tools Meetings#2015-08-18]]
+* [[2015.07.28|Deployment Tools Meetings#2015-07-28]]
+* [[2015.07.21|Deployment Tools Meetings#2015-07-21]]
+* [[2015.07.07|Deployment Tools Meetings#2015-07-07]]
+* [[2015.06.30|Deployment Tools Meetings#2015-06-30]]
+* [[2015.06.23|Deployment Tools Meetings#2015-06-23]]
 
 ### 2015-06-23
 #### Agenda for the Meeting
