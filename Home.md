@@ -54,10 +54,6 @@ MidoNet’s support for VXLAN Gateways (VXGW) allows you to extend a virtual bri
 
 MidoNet is capable of fully decentralized stateful NAT and stateful FW. Connection tracking and NAT information is communicated directly between agents, through the same tunnels used to push packets. This has been achieved thanks to a concept of stateful port groups, which are groups of virtual ports that are logically associated to perform load balancing or for link redundancy.
 
-## Development status
-
-*     The latest release (v2015.06) is considered stable and ready for deployment. 
-
 ## MidoNet Project info
 
 For more info about the MidoNet project, including governance, licensing, architectural principles, and subprojects, check out the Projects overview page.
@@ -75,4 +71,4 @@ The MidoNet documentation contains Quick Start and Operations Guides, Reference 
  * [How to contribute](https://github.com/midonet/midonet/wiki/Contributing-to-MidoNet)
  * [Mailing lists and IRC](https://github.com/midonet/midonet/wiki/Communication)
  * [Source code / Git](https://github.com/midokura/midonet)
- * [Submit a bug report](https://github.com/midokura/midonet/issues)
+ * [Submit a bug report](https://midonet.atlassian.net/)
