@@ -41,11 +41,8 @@ The Bug Deputies are (usually volunteers) designated by the MidoNet PTL and chan
  * Check for duplicates
  * Check that all the fields are filled out (ask the reporter for more information if not)
 * The Bug Deputy must do the following:
- * Prioritize
+ * Prioritize (see [Priorization](#bug-prioritization) above)
  * Label as 'low-hanging-fruit' if it can be handled by a new contributor
-
-### Bug Prioritization
-* See [above](#bug-prioritization).
 
 ### Bug Triage Meetings
 Not actual meetings themselves, but instead part of the regular [MidoNet meetings](https://wiki.openstack.org/wiki/Meetings/MidoNet) instead. Here, the Bug Deputy should point out bugs that need further/special attention.
