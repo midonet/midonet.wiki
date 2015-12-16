@@ -50,7 +50,7 @@ _**IMPORTANT ISSUE**_
 ### MNA­-51 Cannot update external subnet configuration 
 **Ref:**  [MNA­-51](https://midonet.atlassian.net/browse/MNA­-51)
 
-**Symptoms:** The command doesn't take effect and gateway ip cannot be updated in Midonet. 
+**Symptoms:** The command doesn't take effect and gateway ip cannot be updated in MidoNet. 
 
 **Conditions:** ```neutron subnet-update {public_subnet_id} --gateway-ip {subnet_gateway_ip} ```   
 

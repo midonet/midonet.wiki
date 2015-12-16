@@ -157,7 +157,7 @@ For the commit itself, follow the rules below:
 
 ## Coding Standards
 ### Java and Scala
-The Midonet coding standards are based on Google's
+The MidoNet coding standards are based on Google's
 
 https://google-styleguide.googlecode.com/svn/trunk/javaguide.html
 
@@ -172,7 +172,7 @@ The following xml file contains the style guidelines for both scala and java:
 https://github.com/midonet/midonet/blob/master/java-code-style.xml
 
 ### Python
-The Midonet client and Neutron plugin coding standards are based on OpenStack's
+The MidoNet client and Neutron plugin coding standards are based on OpenStack's
 
 http://docs.openstack.org/developer/hacking/
 
@@ -231,7 +231,7 @@ Out-of-the-box thinking
 
 In order to test your code, you can use [Midostack](https://github.com/midonet/midostack/) or [[MmmUsage|MMM]]
 
-## Developer documentation in the Midonet repository
+## Developer documentation in the MidoNet repository
 
   * [Overview](https://github.com/midonet/midonet/blob/master/README.md)
   * [Midolman documentation](https://github.com/midonet/midonet/blob/master/docs/midolman.md)

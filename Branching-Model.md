@@ -187,7 +187,7 @@ Edit (if you need to edit it) the `requirements.txt` file and make sure their ar
 ...e/networking-midonet (release/kilo) >
 ```
 
-Edit the file `devstack/settings` and make sure the Midonet branch is pinned to the last version released of MidoNet:
+Edit the file `devstack/settings` and make sure the MidoNet branch is pinned to the last version released of MidoNet:
 
 ```
 ...e/networking-midonet (release/kilo) > cat devstack/settings | grep MIDONET_BRANCH
@@ -240,7 +240,7 @@ Edit the `requirements.txt` file and make sure their are referencing to the main
 ...e/networking-midonet (stable/kilo) >
 ```
 
-Edit the file `devstack/settings` and make sure the Midonet branch is pinned to the last version released of MidoNet:
+Edit the file `devstack/settings` and make sure the MidoNet branch is pinned to the last version released of MidoNet:
 
 ```
 ...e/networking-midonet (stable/kilo) > cat devstack/settings | grep MIDONET_BRANCH
@@ -286,7 +286,7 @@ Edit the file `requirements.txt` and make sure there are references to the maste
 ...e/networking-midonet (master) >
 ```
 
-Edit the file `devstack/settings` and make sure the Midonet branch is pinned to master:
+Edit the file `devstack/settings` and make sure the MidoNet branch is pinned to master:
 
 ```
 ...e/networking-midonet (release/kilo) > cat devstack/settings | grep MIDONET_BRANCH

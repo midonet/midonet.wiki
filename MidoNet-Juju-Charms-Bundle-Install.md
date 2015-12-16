@@ -15,7 +15,7 @@ Minimal bundle bundle-midonet-openstack-base.yaml installs OpenStack Kilo and Mi
 1. nova-compute
 1. zookeeper
 
-To install the latest MEM Midonet you need to specify the options:
+To install the latest MEM MidoNet you need to specify the options:
 * midonet-release: kilo/mem-1.9
 * mem-username: mido-username
 * mem-password: mido-password
@@ -57,7 +57,7 @@ NSDB node (8GB of RAM):
 * midonet-agent
 * nova-compute
 
-Midonet-api node (8GB of RAM):
+MidoNet-api node (8GB of RAM):
 * midonet-api
 
 

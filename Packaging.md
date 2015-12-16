@@ -72,7 +72,7 @@ For example, package files would look like the following:
 
 ## Neutron MidoNet Plugin
 
-Neuron Midonet Plugin (aka _networking-midonet_) uses a different branching, package name schema from MidoNet, because it has to fit into OpenStack's releases.
+Neutron MidoNet Plugin (aka _networking-midonet_) uses a different branching, package name schema from MidoNet, because it has to fit into OpenStack's releases.
 
 ### Naming Guidelines
 
