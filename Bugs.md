@@ -8,11 +8,9 @@ To report a bug, create a new JIRA issue on the appropriate project.  When you a
 
 Choose the appropriate priority level based on the following guidelines:
 
-* Blocker: Blocks development and/or testing work, production is stopped
-* Critical: Crashes, loss of data, severe memory leak
-* Major: Major loss of function
-* Minor: Minor loss of function, or other problem where easy workaround is present
-* Trivial: Cosmetic problem like misspelled words or misaligned text
+* Critical: Requires immediate attention. Crashes, loss of data, severe memory leak.
+* Major: Requires urgent attention (as soon as possible). Major loss of function.
+* Minor: Best effort. Minor loss of function, or other problem where easy workaround is present. Cosmetic problem like misspelt words or misaligned text.
 
 Each new issue should include the following information:
 
