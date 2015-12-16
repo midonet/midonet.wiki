@@ -4,13 +4,13 @@ This guide intends to easily get you started with using MidoNet.
 ## Try MidoNet with Quickstart
 For the impatient users; we have a fast path to get started. This is not intended for production environments.
 
-MidoNet Quickstart enables you to start an all-in-one node OpenStack + MidoNet environment with a single command, by making use of MidoNet [Puppet Modules](https://github.com/midonet/puppet-midonet). It installs MidoNet and OpenStack from packages and configures/runs OpenStack to use MidoNet as the Neutron plugin.
+MidoNet Quickstart enables you to start an all-in-one node OpenStack + MidoNet environment with a single command. It installs MidoNet and OpenStack from packages and configures/runs OpenStack to use MidoNet as the Neutron plugin.
 
 Use the following command on an Ubuntu 14.04 environment to run the MidoNet Quickstart:
 `
 $ curl -sL quickstart.midonet.org | sudo bash
 `
-This command will install a MidoNet 2015.01 with OpenStack Juno. It will give the instructions to log in into Horizon once finished.
+This command will install the latest MidoNet with OpenStack. Once finished, you will be told how to log into Horizon.
 
 ## Get familiar with MidoNet
 In order to install MidoNet you will need to be familiar with the basic concepts of MidoNet.
