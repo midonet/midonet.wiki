@@ -63,7 +63,6 @@ For more info about the MidoNet project, including governance, licensing, archit
 The MidoNet documentation contains Quick Start and Operations Guides, Reference Architecture, API docs, and more:
 
 * [MidoNet Documentation](https://docs.midonet.org)
-
 * [MidoNet API Reference](https://docs.midonet.org/docs/latest/rest-api/) 
 
 ## Developer resources
