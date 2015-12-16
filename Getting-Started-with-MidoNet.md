@@ -23,7 +23,7 @@ We recommend you read the following:
 ## Before you start
 As any software, MidoNet has prerequisites that must be carefully reviewed before the install.
 
-* [[Compatibility Guide|MidoNet-2015.03-Release-Notes#recommended-platforms]]
+* [[Compatibility Guide|MidoNet-5.0.0-Release-Notes#recommended-platforms]]
 
 ## Installing MidoNet
 There are two ways to install MidoNet: building from source or downloading packages.
