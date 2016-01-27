@@ -105,7 +105,7 @@ Reference: [MNA-55](https://midonet.atlassian.net/browse/MNA-55)
 Neutron FWaaS is a tenant-facing API to configure FW Policy (set of ACCEPT/DROP rules) and attach FW instances to Tenant Routers. The router-level Firewall is another layer of security managed by the Tenant Admin, on top of that provided by Security Groups (often managed by Tenant Users).
 
 ### Others
-See the [full list](https://midonet.atlassian.net/projects/MNA/versions/11200) of New Features and Bug fixes in Jira.
+See the [full list](https://midonet.atlassian.net/projects/MNA/versions/12100) of New Features and Bug fixes in Jira.
 
 ## Known issues
 See the [list of open bugs](https://midonet.atlassian.net/issues/?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20%28%22In%20Progress%22%2C%20Reopened%2C%20Proposed%2C%20Blocked%2C%20%22User%20Verification%22%2C%20%22Waiting%20For%20Reporter%22%29%20AND%20priority%20in%20%28Critical%2C%20Major%29%20AND%20affectedVersion%20%3D%205.0.1) in Jira.
