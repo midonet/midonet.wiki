@@ -11,7 +11,7 @@ Some of the benefits that come from using MidoNet in your IaaS cloud are:
 ## Release
 The last release of MidoNet is **5.0.1**.
 
-Check the [release notes](https://github.com/midonet/midonet/wiki/MidoNet-5.0.0-Release-Notes) for this version and the [release schedule](https://github.com/midonet/midonet/wiki/Release-Schedule) for all past and future versions.
+Check the [release notes](https://github.com/midonet/midonet/wiki/MidoNet-5.0.1-Release-Notes) for this version and the [release schedule](https://github.com/midonet/midonet/wiki/Release-Schedule) for all past and future versions.
 
 ## Feature list
 
