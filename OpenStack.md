@@ -18,3 +18,4 @@ As of the Liberty release, the following additional features are supported:
 * Port-security
 * Allowed address pairs
 * Extra Routes
+* ML2 (separate, experimental driver)
