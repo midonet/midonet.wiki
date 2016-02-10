@@ -11,6 +11,7 @@ MidoNet integrates with OpenStack's Neutron.  As of the Juno release, the follow
 * Quotas
 * [[LBaaS (Load Balancer as a Service)|LBaaS]]
 * [[Docker with OpenStack|Docker]]
+* Subnet Allocation
 
 As of the Liberty release, the following additional features are supported:
 
