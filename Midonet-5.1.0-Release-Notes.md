@@ -45,7 +45,7 @@ Note that MidoNet 5.0 is still supported and getting bug fixes. Users whose main
 ## Feature list
 
 ### VPNaaS
-
+MidoNet provides VPNaaS support compatible with Neutron implementation. It enables setting up VPNs between tenant of the same or separate Openstack platforms. A VPN can also be established between a client outside of the Openstack platform.
 
 ### Router peering
 The router peering feature of MidoNet provides overlay connectivity between multiple sites with VXLAN tunneling. The following section describes the Neutron CLI and REST API commands to set up router peering. All of the following operations are executed only by the cloud operator.
