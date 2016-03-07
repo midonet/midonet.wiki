@@ -40,7 +40,7 @@ Those are the platforms that were tested; MidoNet might work with other distribu
 
 ## Upgrade path
 MidoNet can be upgraded from 5.0 to 5.1.
-Note that MidoNet 5.0 is still supported and getting bug fixes. Users whose main concern is stability  
+Note that MidoNet 5.0 is still supported and getting bug fixes. Users whose main concern is stability are advised to use version 5.0. 
 
 ## Feature list
 
