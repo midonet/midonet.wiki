@@ -51,10 +51,10 @@ Note that MidoNet 5.0 is still supported and getting bug fixes. Users whose main
 
 
 ## Known issues
-See the [list of open bugs](https://midonet.atlassian.net/issues/?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20%28%22In%20Progress%22%2C%20Reopened%2C%20Proposed%2C%20Blocked%2C%20%22User%20Verification%22%2C%20%22Waiting%20For%20Reporter%22%29%20AND%20priority%20in%20%28Critical%2C%20Major%29%20AND%20affectedVersion%20%3D%205.0.1) in Jira.
+See the [list of open bugs](https://midonet.atlassian.net/browse/MNA-1120?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20(%22In%20Progress%22%2C%20Reopened%2C%20Proposed%2C%20Blocked%2C%20%22User%20Verification%22%2C%20%22Waiting%20For%20Reporter%22)%20AND%20priority%20in%20(Critical%2C%20Major)%20AND%20affectedVersion%20%3D%205.1.0) in Jira.
 
 ## Fixed issues
-See the [list of fixed bugs](https://midonet.atlassian.net/issues/?jql=statusCategory%20%3D%20done%20AND%20type%3Dbug%20and%20project%20%3D%20MidoNet%20AND%20fixVersion%20%3D%205.0.1%20ORDER%20BY%20priority%20DESC%2C%20key%20ASC) in Jira.
+See the [list of fixed bugs](https://midonet.atlassian.net/issues/?jql=statusCategory%20%3D%20done%20AND%20type%3Dbug%20and%20project%20%3D%20MidoNet%20AND%20fixVersion%20%3D%205.1.0%20ORDER%20BY%20priority%20DESC%2C%20key%20ASC) in Jira.
 
 ## Milestones
 | Date               | Milestone      |
