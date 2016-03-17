@@ -45,10 +45,10 @@ The figure below shows that external networks no longer hang off of the single e
 
 [[images/mn50edgemodel.png]]
 
+You can take two approaches to configure an edge router (for example, to set up BGP).  You can take do the same thing you did with the Provider Router and use midonet-cli to do necessary configurations on the router.  However, to provide even better compatibility with Neutron, you can configure it using Neutron API.  In Neutron, there is no such thing as a router port.  To represent a router port in Neutron, a new network type 'uplink' was introduced in Neutron.  'Uplink' network represents the physical network interfacing the edge router ports.  By creating ports on the uplink networks, these ports are effectively translated to router ports in MidoNet.  To configure uplink networks, refer to the Quick Start Guide](https://docs.midonet.org/docs/v5.0/en/quick-start-guide/ubuntu-1404_liberty/content/edge_router_setup.html).
 
 ### ML2
 
 Starting in Liberty, networking-midonet (the plugin) provides ML2 support.  By configuring midonet mechanism driver in the ML2 plugin, it is now possible to run MidoNet and other SDN vendor solutions on a single Neutron deployment.  One caveat is that currently there is no support to connect two L2 networks backed by different drivers.  For example, you cannot have OVS-backed Neutron network and MidoNet-backed Neutron network to be connected by a Neutron router.  However, you can get around it by simply launching a VM plugged into both networks and use it as a router.
 
 MidoNet ML2 mechanism driver is only compatible with v5.0 onward.
-
