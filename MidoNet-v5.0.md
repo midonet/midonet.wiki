@@ -2,7 +2,21 @@
 
 ## ZOOM
 
+Midonet uses Zookeeper for its topology store. While Zookeeper has some advantages over relational database systems, two major drawback is the lack of referential integrity enforcement and secondary indices. For example, a SQL schema can be designed such that when a router is deleted, all of its ports are automatically deleted, or alternatively that attempts to delete a router will fail as long as the router has ports. Zookeeper is agnostic with respect to the contents of its data nodes, and thus provides no built-in way to do this, or even to find out what ports a router has, short of scanning all the ports.
+
+In 1.X, we worked around this limitation by a system of explicit two-way references. When creating a router port, for example, we would find the router indicated by the port's `routerId` property and add the port's ID to the router's `portIds` property. When deleting the port, we would again find the router indicated by the port's `routerId` field and remove the port's ID from the router's `portIds` property. When deleting the router, we would check to see if its `portIds` list was empty. If so, we would allow the deletion to proceed, but if not we would return an error stating the router could not be deleted because it had one or more ports.
+
+All of this was enforced via manually coding these behaviors on a case-by-case basis, which was both tedious and error-prone. Starting in Midonet 5.0, the topology store is maintained by the ZookeeperObjectMapper (ZOOM), a component of the Midonet Cluster that automates the maintenance of these two-way references and enforcement of certain rules, such as:
+
+* When creating or updating an object such that it contains a reference to another object, the other object must exist.
+* One-to-one or one-to-many relationships must be respected. For example, a router may have many ports, but a port can belong to only one router.
+* Two objects of the same type and same ID may not exist.
+
+The details of the relationships between particular objects are specified declaratively, making the enforcement of these relationships easier and much less error-prone than in Midonet 1.X.
+
 ## MidoNet Cluster
+
+{Alex to fill in this part}
 
 # Neutron
 
@@ -69,12 +83,4 @@ Refer to [OpenStack API documentation](http://specs.openstack.org/openstack/neut
 Starting with Liberty, MidoNet v5.0 supports extra routes extension.  With extra routes extension, you can now add arbitrary routes on the router, as long as the destination IP specified is included in the subnets attached to the router.  
 
 Refer to [OpenStack API documentation](http://specs.openstack.org/openstack/neutron-specs/specs/api/extra_routes.html) for more details.
-
-## Distributed Metadata Service
-
-Another key feature of MidoNet v5.0 is the distributed metadata service.  Until v1.9, to provide metadata service, Neutron's DHCP and metadata agents had to be running.  With distributed metadata service, these agents are no longer required as midonet agents themselves act as the proxy for the metadata service (nova API).  With this approach metadata requests go directly to the metadata server from the compute hosts as opposed to needing to go through the DHCP agent managed namespaces.
-
-Refer to the MidoNet source for:
-* [Technical documentation] (https://github.com/midonet/midonet/blob/master/docs/openstack-metadata.md)
-* [Usage guide] (https://github.com/midonet/midonet/blob/master/docs/openstack-metadata-usage.md)
 
