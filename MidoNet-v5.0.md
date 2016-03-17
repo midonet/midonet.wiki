@@ -60,5 +60,13 @@ To configure FWaaS, refer to [networking-midonet's README](https://github.com/op
 
 Starting in Kilo, MidoNet v5.0 supports port security extension.  General information on this feature can be found in [OpenStack Wiki](https://wiki.openstack.org/wiki/Neutron/ML2PortSecurityExtensionDriver) (disregard that it says 'ML2'.  This feature applies to MidoNet plugin too).
 
+Port security is used to disable anti-spoofing rules that get automatically created when a VM launches with a security group.  When port security is enabled, all the security group rules are disabled as well.  You can toggle port security on each port or on the network (all ports on the network).
+
+## Allowed Address Pairs
+
+Starting in Liberty, MidoNet v5.0 supports allowed address pairs extension.  Please refer to [OpenStack documentation](http://specs.openstack.org/openstack/neutron-specs/specs/api/allowed_address_pairs.html) for the details on its feature.
+
+With this extension, it is possible to allow arbitrary IP/MAC pairs to bypass the anti-spoofing rules.  You can also specify /0 address which allows all addresses to skip antispoofing protection.
+
 
 
