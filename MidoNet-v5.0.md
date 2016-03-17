@@ -59,13 +59,15 @@ MidoNet ML2 mechanism driver is only compatible with v5.0 onward.  To configure 
 
 ### FWaaS
 
-Starting in Liberty, MidoNet also provides FWaaS support.  With FWaaS, you can attach a logical Firewall device with ACL rules to any Neutron router.
+Starting in Liberty, MidoNet v5.0 provides FWaaS support.  With FWaaS, you can attach a logical Firewall device with ACL rules to any Neutron router.
 
 Refer to the [OpenStack FWaaS doc](http://specs.openstack.org/openstack/neutron-specs/specs/api/firewall_as_a_service__fwaas_.html) for more information about its API operations.
 
-To configure FWaaS, refer to [networking-midonet's README](https://github.com/openstack/networking-midonet#fwaas).  (TODO: Add to midonet doc)
+To configure FWaaS, refer to [networking-midonet's README](https://github.com/openstack/networking-midonet#fwaas).
 
+### Port Security
 
+Starting in Kilo, MidoNet v5.0 supports port security extension.  General information on this feature can be found in [OpenStack Wiki](https://wiki.openstack.org/wiki/Neutron/ML2PortSecurityExtensionDriver) (disregard that it says 'ML2'.  This feature applies to MidoNet plugin too).
 
 
 
