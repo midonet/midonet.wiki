@@ -11,6 +11,7 @@
   * [[Branching Model]]
   * [[Gerrit Access Rights|Gerrit Access Rights Policies]]
   * [[Packaging]]
+  * [[MidoNet-v5.0]]
 * [[Communication]]
 * [[Governance]]
 * [[Meetings]]
