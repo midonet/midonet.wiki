@@ -2,11 +2,7 @@
 
 ## ZOOM
 
-{Brandon to fill in this part}
-
 ## MidoNet Cluster
-
-{Alex to fill in this part}
 
 # Neutron
 
