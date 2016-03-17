@@ -50,3 +50,5 @@ The figure below shows that external networks no longer hang off of the single e
 
 Starting in Liberty, networking-midonet (the plugin) provides ML2 support.  By configuring midonet mechanism driver in the ML2 plugin, it is now possible to run MidoNet and other SDN vendor solutions on a single Neutron deployment.  One caveat is that currently there is no support to connect two L2 networks backed by different drivers.  For example, you cannot have OVS-backed Neutron network and MidoNet-backed Neutron network to be connected by a Neutron router.  However, you can get around it by simply launching a VM plugged into both networks and use it as a router.
 
+MidoNet ML2 mechanism driver is only compatible with v5.0 onward.
+
