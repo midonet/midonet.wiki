@@ -2,18 +2,9 @@
 
 ### ZOOM
 
-The biggest change made in MidoNet in v5.0 is the introduction of ZOOM (Zookeeper Object Mapper).
-
 {Brandon to fill in this part}
 
-The main intent of this change is refactoring of MidoNet data access layer code, so it is mostly transparent to the users, but it may also have impact on users indirectly as follows:
-
-* Less likely to get into data inconsistencies between MidoNet and Neutron.
-* Faster development of Neutron to MidoNet translation as boiler plate code has been removed, which means more features get pushed quicker.
-
 ### MidoNet Cluster
-
-Another significant change is the introduction of midonet-cluster.  As of v5.0, midonet-api package is no more and is replaced by midonet-cluster.   midonet-cluster offers the following features and benefits:
 
 {Alex to fill in this part}
 
