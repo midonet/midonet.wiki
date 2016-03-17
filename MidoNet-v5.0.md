@@ -37,13 +37,9 @@ The model clearly does not match Neutron’s in following ways:
 
 [[images/mn19edgemodel.png]]
 
-In MN 5.0 we decided to harmonize MidoNet’s routing model with Neutron’s without sacrificing our L3 principles and scaling characteristics. In a nutshell, we got rid of the point-to-point links between the Provider router and the Tenant routers. 
+In MN v5.0 we decided to harmonize MidoNet’s routing model with Neutron’s without sacrificing our L3 principles and scaling characteristics. In a nutshell, we got rid of the point-to-point links between the Provider Router and the Tenant routers.  Having a MidoNet router at the edge of the cloud is still possible but it is now optional.  Also, you can not create multiple such routers whereas in v1.9, only one could ever get created.  In order to avoid confusion with Neutron 'network provider' extension, these routers are referred to as 'Edge' routers.  
 
-Also:
-* We started referring to the “Provider” router as an “Edge” router (especially to avoid confusion with Neutron Network’s Provider extension).
-* Floating IP and Tenant SNAT functionality works even if you don’t configure the Provider/Edge router.
-* The Edge router still supports BGP on its uplinks (and this is a must for production deployments).
-* MidoNet’s bridge already supported MAC-port and IP-MAC seeding, for both ARP steering (to avoid flooding but still deliver the ARP requests to their destinations) and/or answering ARP replies ourselves. We leveraged this and dropped the /32-route-per-floating-ip in the Provider/Edge router.
+The edge routers are nothing more than admin-owned Neutron routers that act as the gateway on the external networks.  Because they are Neutron routers, they are visible in Neutron CLI and Horizon.  In addition, because the edge routers are optional, the operator is free to choose their own router as the gateway by extending the external network to their physical network.
 
 [[images/mn50edgemodel.png]]
 
