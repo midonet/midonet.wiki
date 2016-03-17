@@ -45,7 +45,11 @@ The figure below shows that external networks no longer hang off of the single e
 
 [[images/mn50edgemodel.png]]
 
-You can take two approaches to configure an edge router (for example, to set up BGP).  You can take do the same thing you did with the Provider Router and use midonet-cli to do necessary configurations on the router.  However, to provide even better compatibility with Neutron, you can configure it using Neutron API.  In Neutron, there is no such thing as a router port.  To represent a router port in Neutron, a new network type 'uplink' was introduced in Neutron.  'Uplink' network represents the physical network interfacing the edge router ports.  By creating ports on the uplink networks, these ports are effectively translated to router ports in MidoNet.  To configure uplink networks, refer to the Quick Start Guide](https://docs.midonet.org/docs/v5.0/en/quick-start-guide/ubuntu-1404_liberty/content/edge_router_setup.html).
+In order to configure the edge router, a router port needs to be created and used for other configurations such as BGP.  In Neutron, there is no concept of a router port.  To represent this foreign concept in Neutron, 'uplink' networks were introduced.  These are simply regular admin-owned Neutron networks with type set to 'uplink'.  Any port created on this network effectively turns into a router port in MidoNet.  Please refer to [Quick Start Guide](https://docs.midonet.org/docs/v5.0/en/quick-start-guide/ubuntu-1404_liberty/content/edge_router_setup.html).
+
+Note that it is also possible to bypass the uplink network configuration and use MidoNet CLI as you did in v1.9 on the Provider Router.  However, to maintain data consistency with Neutron, it is recommended to use the uplink network API instead.
+
+BGP support is coming to Mitaka in Neutron, but for pre-Mitaka, you still need to use MidoNet CLI.
 
 ### ML2
 
