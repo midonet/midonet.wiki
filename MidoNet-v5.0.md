@@ -1,0 +1,39 @@
+## Architecture Change
+
+### ZOOM
+
+The biggest change made in MidoNet in v5.0 is the introduction of ZOOM (Zookeeper Object Mapper).
+
+{Brandon to fill in this part}
+
+The main intent of this change is refactoring of MidoNet data access layer code, so it is mostly transparent to the users, but it may also have impact on users indirectly as follows:
+
+* Less likely to get into data inconsistencies between MidoNet and Neutron.
+* Faster development of Neutron to MidoNet translation as boiler plate code has been removed, which means more features get pushed quicker.
+
+### MidoNet Cluster
+
+Another significant change is the introduction of midonet-cluster.  As of v5.0, midonet-api package is no more and is replaced by midonet-cluster.   midonet-cluster offers the following features and benefits:
+
+{Alex to fill in this part}
+
+## Neutron
+
+v5.0 is compatible with Kilo, Liberty and Mitaka Neutron versions.
+
+### Edge Router Model
+
+The biggest change made in v5.0 is the Edge Router model that applies to all v5.0-compatible Neutron versions.
+
+The figure below shows how MidoNet’s Neutron plugin for v1.9 represents the Neutron topology. The external network functionality depends on the presence of the MidoNet Provider Router that is created implicitly as soon as the first external network is created in Neutron. Without the MidoNet Provider Router, Floating IP and Tenant router SNAT do not work.
+
+Neutron tenant routers are connected to the Provider Router in point-to-point overlay link when an external network is specified as 'gateway' on tenant router either in creation or update.  The Provider router is invisible to Neutron, so the links between the Provider Router and tenant routers cannot be represented in Neutron.  Furthermore, any operation you may want to do on the Provider Router must go through MidoNet API directly (via midonet-cli for example).
+
+Floating IPs are implemented by adding /32 routes to the Provider Router, directing traffic via the appropriate point-to-point link to the correct Tenant router.
+
+The model clearly does not match Neutron’s:
+* External networks hang off the Provider Router, and if there are VMs directly on them, the Provider Router has to ARP reply for all the Tenant SNAT addresses and for all assigned Floating IPs.
+* There is no way to easily provide L2 connectivity to all the Tenant routers (something everyone familiar with Neutron’s model initially expects).
+
+
+
