@@ -16,7 +16,7 @@ The details of the relationships between particular objects are specified declar
 
 ## MidoNet Cluster
 
-{Alex to fill in this part}
+TODO
 
 # Neutron
 
