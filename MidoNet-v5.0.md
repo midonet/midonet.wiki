@@ -35,5 +35,5 @@ The model clearly does not match Neutron’s:
 * External networks hang off the Provider Router, and if there are VMs directly on them, the Provider Router has to ARP reply for all the Tenant SNAT addresses and for all assigned Floating IPs.
 * There is no way to easily provide L2 connectivity to all the Tenant routers (something everyone familiar with Neutron’s model initially expects).
 
-
+[[images/mn19edgemodel.png]]
 
