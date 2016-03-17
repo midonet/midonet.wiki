@@ -50,7 +50,7 @@ MidoNet ML2 mechanism driver is only compatible with v5.0 onward.  To configure 
 
 ## FWaaS
 
-Starting in Liberty, MidoNet v5.0 provides FWaaS support.  With FWaaS, you can attach a logical Firewall device with ACL rules to any Neutron router.
+Starting with Liberty, MidoNet v5.0 provides FWaaS support.  With FWaaS, you can attach a logical Firewall device with ACL rules to any Neutron router.
 
 Refer to the [OpenStack FWaaS doc](http://specs.openstack.org/openstack/neutron-specs/specs/api/firewall_as_a_service__fwaas_.html) for more information about its API operations.
 
@@ -58,15 +58,19 @@ To configure FWaaS, refer to [networking-midonet's README](https://github.com/op
 
 ## Port Security
 
-Starting in Kilo, MidoNet v5.0 supports port security extension.  General information on this feature can be found in [OpenStack Wiki](https://wiki.openstack.org/wiki/Neutron/ML2PortSecurityExtensionDriver) (disregard that it says 'ML2'.  This feature applies to MidoNet plugin too).
+Starting with Kilo, MidoNet v5.0 supports port security extension.  General information on this feature can be found in [OpenStack Wiki](https://wiki.openstack.org/wiki/Neutron/ML2PortSecurityExtensionDriver) (disregard that it says 'ML2'.  This feature applies to MidoNet plugin too).
 
 Port security is used to disable anti-spoofing rules that get automatically created when a VM launches with a security group.  When port security is enabled, all the security group rules are disabled as well.  You can toggle port security on each port or on the network (all ports on the network).
 
 ## Allowed Address Pairs
 
-Starting in Liberty, MidoNet v5.0 supports allowed address pairs extension.  Please refer to [OpenStack documentation](http://specs.openstack.org/openstack/neutron-specs/specs/api/allowed_address_pairs.html) for the details on its feature.
+Starting with Liberty, MidoNet v5.0 supports allowed address pairs extension.  With this extension, it is possible to allow arbitrary IP/MAC pairs to bypass the anti-spoofing rules.  You can also specify /0 address which allows all addresses to skip antispoofing protection.
 
-With this extension, it is possible to allow arbitrary IP/MAC pairs to bypass the anti-spoofing rules.  You can also specify /0 address which allows all addresses to skip antispoofing protection.
+Refer to [OpenStack API documentation](http://specs.openstack.org/openstack/neutron-specs/specs/api/allowed_address_pairs.html) for more details.
 
+## Extra Routes
 
+Starting with Liberty, MidoNet v5.0 supports extra routes extension.  With extra routes extension, you can now add arbitrary routes on the router, as long as the destination IP specified is included in the subnets attached to the router.  
+
+Refer to [OpenStack API documentation](http://specs.openstack.org/openstack/neutron-specs/specs/api/extra_routes.html) for more details.
 
