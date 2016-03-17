@@ -84,6 +84,11 @@ Starting with Liberty, MidoNet v5.0 supports extra routes extension.  With extra
 
 Refer to [OpenStack API documentation](http://specs.openstack.org/openstack/neutron-specs/specs/api/extra_routes.html) for more details.
 
+## Provider Network
+
+Starting with Liberty, MidoNet v5.0 supports provider extension, but only to set up the uplink networks explained in the Edge Router Model section.  An uplink network is a Neutron 'provider' network with type 'uplink'.  Provider extension had to be supported to be able to differentiate networks by type.
+
+
 ## Distributed Metadata Service
 
 Another key feature of MidoNet v5.0 is the distributed metadata service. Until v1.9, to provide metadata service, Neutron's DHCP and metadata agents had to be running. With distributed metadata service, these agents are no longer required as midonet agents themselves act as the proxy for the metadata service (nova API). With this approach metadata requests go directly to the metadata server from the compute hosts as opposed to needing to go through the DHCP agent managed namespaces.
@@ -92,4 +97,3 @@ Refer to the MidoNet source for:
 
 * [Technical doc](https://github.com/midonet/midonet/blob/master/docs/openstack-metadata.md)
 * [Usage doc](https://github.com/midonet/midonet/blob/master/docs/openstack-metadata-usage.md)
-
