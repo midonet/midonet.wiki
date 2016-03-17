@@ -39,8 +39,14 @@ The model clearly does not match Neutron’s in following ways:
 
 In MN v5.0 we decided to harmonize MidoNet’s routing model with Neutron’s without sacrificing our L3 principles and scaling characteristics. In a nutshell, we got rid of the point-to-point links between the Provider Router and the Tenant routers.  Having a MidoNet router at the edge of the cloud is still possible but it is now optional.  Also, you can not create multiple such routers whereas in v1.9, only one could ever get created.  In order to avoid confusion with Neutron 'network provider' extension, these routers are referred to as 'Edge' routers.  
 
-The edge routers are nothing more than admin-owned Neutron routers that act as the gateway on the external networks.  Because they are Neutron routers, they are visible in Neutron CLI and Horizon.  In addition, because the edge routers are optional, the operator is free to choose their own router as the gateway by extending the external network to their physical network.
+The edge routers are nothing more than admin-owned Neutron routers that act as the gateway on the external networks.  Because they are Neutron routers, they are visible in Neutron CLI and Horizon.  In addition, because the edge routers are optional, the operator is free to choose their own router as the gateway by extending the external network to their physical network.  Furthermore, now that the virtual topology resembles closely that of Neutron's, it makes it much easier to migrate from non-MidoNet Neutron deployment.
+
+The figure below shows that external networks no longer hang off of the single edge router, but they sit in between the edge routers and the tenant routers.
 
 [[images/mn50edgemodel.png]]
 
+
+### ML2
+
+Starting in Liberty, networking-midonet (the plugin) provides ML2 support.  By configuring midonet mechanism driver in the ML2 plugin, it is now possible to run MidoNet and other SDN vendor solutions on a single Neutron deployment.  One caveat is that currently there is no support to connect two L2 networks backed by different drivers.  For example, you cannot have OVS-backed Neutron network and MidoNet-backed Neutron network to be connected by a Neutron router.  However, you can get around it by simply launching a VM plugged into both networks and use it as a router.
 
