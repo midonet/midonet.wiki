@@ -16,6 +16,8 @@ The details of the relationships between particular objects are specified declar
 
 ## MidoNet Cluster
 
+midonet-api package has been replaced with midonet-cluster.
+
 TODO
 
 # Neutron
