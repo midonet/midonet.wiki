@@ -1,4 +1,4 @@
-## Architecture Change
+## Architecture
 
 ### ZOOM
 
@@ -31,9 +31,20 @@ Neutron tenant routers are connected to the Provider Router in point-to-point ov
 
 Floating IPs are implemented by adding /32 routes to the Provider Router, directing traffic via the appropriate point-to-point link to the correct Tenant router.
 
-The model clearly does not match Neutron’s:
+The model clearly does not match Neutron’s in following ways:
 * External networks hang off the Provider Router, and if there are VMs directly on them, the Provider Router has to ARP reply for all the Tenant SNAT addresses and for all assigned Floating IPs.
 * There is no way to easily provide L2 connectivity to all the Tenant routers (something everyone familiar with Neutron’s model initially expects).
 
 [[images/mn19edgemodel.png]]
+
+In MN 5.0 we decided to harmonize MidoNet’s routing model with Neutron’s without sacrificing our L3 principles and scaling characteristics. In a nutshell, we got rid of the point-to-point links between the Provider router and the Tenant routers. 
+
+Also:
+* We started referring to the “Provider” router as an “Edge” router (especially to avoid confusion with Neutron Network’s Provider extension).
+* Floating IP and Tenant SNAT functionality works even if you don’t configure the Provider/Edge router.
+* The Edge router still supports BGP on its uplinks (and this is a must for production deployments).
+* MidoNet’s bridge already supported MAC-port and IP-MAC seeding, for both ARP steering (to avoid flooding but still deliver the ARP requests to their destinations) and/or answering ARP replies ourselves. We leveraged this and dropped the /32-route-per-floating-ip in the Provider/Edge router.
+
+[[images/mn50edgemodel.png]]
+
 
