@@ -6,7 +6,7 @@ For the impatient users; we have a fast path to get started. This is not intende
 
 MidoNet Quickstart enables you to start an all-in-one node OpenStack + MidoNet environment with a single command. It installs MidoNet and OpenStack from packages and configures/runs OpenStack to use MidoNet as the Neutron plugin.
 
-Use the following command on an Ubuntu 14.04 environment to run the MidoNet Quickstart:
+Use the following command on a 64-bit Ubuntu 14.04 environment to run the MidoNet Quickstart:
 `
 $ curl -sL quickstart.midonet.org | sudo bash
 `
