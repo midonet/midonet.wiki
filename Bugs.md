@@ -36,7 +36,7 @@ Due to differences in tools and size of our team/project, we use a simplified ve
 ### Bug Deputy
 The Bug Deputies are (usually volunteers) designated by the MidoNet PTL and change after every Bug Triage Meeting after they finished reporting. They also maintain the bug stats on the meeting page.
 
-Bug deputies this sprint are: Brandon (Slack: @brandon), Miguel (Slack: @miguel) and Xavi (Slack: @xavileon).
+Bug deputies this sprint are: Takashi (Slack: @yamamoto), Miguel (Slack: @miguel) and Xavi (Slack: @xavileon).
 
 ### When a new bug is filed
 * Anyone could do the following:
