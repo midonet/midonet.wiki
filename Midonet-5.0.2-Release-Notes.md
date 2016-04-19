@@ -45,6 +45,8 @@ Those are the platforms that were tested; MidoNet might work with other distribu
 
 See the details of MidoNet 5.0 features in the [5.0.0 release notes](https://github.com/midonet/midonet/wiki/MidoNet-5.0.0-Release-Notes).
 
+MidoNet now supports Keystone V3, see [GerritHub](https://review.gerrithub.io/#/c/264175/).
+
 ## Known issues
 See the [list of open bugs](https://midonet.atlassian.net/browse/MNA-1136?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20(%22In%20Progress%22%2C%20Reopened%2C%20Proposed%2C%20Blocked%2C%20%22User%20Verification%22%2C%20%22Waiting%20For%20Reporter%22)%20AND%20affectedVersion%20in%20(5.0.0%2C%205.0.1%2C%205.0.2)) in Jira.
 
