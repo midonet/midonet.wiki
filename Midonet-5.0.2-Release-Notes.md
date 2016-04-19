@@ -41,11 +41,6 @@ URL of the repositories:
 
 Those are the platforms that were tested; MidoNet might work with other distributions or Openstack versions, we would love to hear your experience.
 
-## Upgrade path
-At time of release, there is no upgrade path from 2015.06 ; a fresh install is recommended.
-
-An upgrade tool is worked on as part of MNA-199 and MNA-48.
-
 ## Feature list
 
 See the details of MidoNet 5.0 features in the [5.0.0 release notes](https://github.com/midonet/midonet/wiki/MidoNet-5.0.0-Release-Notes).
