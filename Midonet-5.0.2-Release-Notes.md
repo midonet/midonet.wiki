@@ -21,23 +21,23 @@ URL of the repositories:
 
 | Package                       | Version (Ubuntu)    | Version (Red Hat)      |
 |:------------------------------|:--------------------|:-----------------------|
-| python-midonetclient          | 5.0.1               | 5.0.1-0.1              |
+| python-midonetclient          | 5.0.2               | 5.0.2-1.0              |
 | quagga                        | 0.99.23.1-0midokura | 0.99.23-0.el7.midokura |
-| zkdump                        | 1.03                | 1.03-1                 |
+| zkdump                        | 1.05                | 1.05-1                 |
 | zookeeper                     | 3.4.5+dfsg-1        | 3.4.5-1                |
-| midolman                      | 5.0.1               | 5.0.1-0.1              |
-| midonet-api                   | 5.0.1               | 5.0.1-0.1              |
-| python-neutron-plugin-midonet | 2015.1.4            | 2015.1.4-1             |
+| midolman                      | 5.0.2               | 5.0.2-1.0              |
+| midonet-cluster               | 5.0.2               | 5.0.2-1.0              |
+| python-neutron-plugin-midonet | 2015.1.4-1          | 2015.1.4-1             |
 | openjdk-8-jre-headless        | 8u45-b14-1~14.04    | -                      |
 | java-1.8.0-openjdk-headless   | -                   | 1.8.0.65-2.b17.el7_1   |
 
 ## Recommended platforms
 | Operating System | OpenStack | MidoNet         |
 |:-----------------|:----------|:----------------|
-| Ubuntu 14.04 LTS | Kilo      | MidoNet 5.0.1   |
-| CentOS 7         | Kilo      | MidoNet 5.0.1   |
-| Ubuntu 14.04 LTS | Liberty   | MidoNet 5.0.1   |
-| CentOS 7         | Liberty   | MidoNet 5.0.1   |
+| Ubuntu 14.04 LTS | Kilo      | MidoNet 5.0.2   |
+| CentOS 7         | Kilo      | MidoNet 5.0.2   |
+| Ubuntu 14.04 LTS | Liberty   | MidoNet 5.0.2   |
+| CentOS 7         | Liberty   | MidoNet 5.0.2   |
 
 Those are the platforms that were tested; MidoNet might work with other distributions or Openstack versions, we would love to hear your experience.
 
