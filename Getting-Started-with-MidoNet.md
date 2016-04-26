@@ -10,7 +10,7 @@ Use the following command on a 64-bit Ubuntu 14.04 environment to run the MidoNe
 `
 $ curl -sL quickstart.midonet.org | sudo bash
 `
-This command will install the latest MidoNet with OpenStack. Once finished, you will be told how to log into Horizon.
+This command will install MidoNet with OpenStack. Once finished, you will be told how to log into Horizon.
 
 ## Get familiar with MidoNet
 In order to install MidoNet you will need to be familiar with the basic concepts of MidoNet.
