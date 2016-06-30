@@ -8,9 +8,8 @@ The focus of this release is on multi-sites support; many improvements and featu
 **Important Note: MidoNet now depends on Java 8.**
 
 URL of the repositories:
-* MidoNet : http://builds.midonet.org/midonet-5/
+* MidoNet : http://builds.midonet.org/midonet-5.2/
 * OpenStack MidoNet plugin 
-  * Kilo : http://builds.midonet.org/openstack-kilo/
   * Liberty : http://builds.midonet.org/openstack-liberty/
   * Misc : http://builds.midonet.org/misc/
 
