@@ -17,12 +17,12 @@ URL of the repositories:
 
 | Package                       | Version (Ubuntu)    | Version (Red Hat)      |
 |:------------------------------|:--------------------|:-----------------------|
-| python-midonetclient          | 5.1.0               | 5.1.0-0.1              |
+| python-midonetclient          | 5.2.0               | 5.2.0-0.1              |
 | quagga                        | 0.99.23.1-0midokura | 0.99.23-0.el7.midokura |
 | zkdump                        | 1.03                | 1.03-1                 |
 | zookeeper                     | 3.4.5+dfsg-1        | 3.4.5-1                |
-| midolman                      | 5.1.0               | 5.1.0-0.1              |
-| midonet-api                   | 5.1.0               | 5.1.0-0.1              |
+| midolman                      | 5.2.0               | 5.2.0-0.1              |
+| midonet-api                   | 5.2.0               | 5.2.0-0.1              |
 | python-neutron-plugin-midonet | 2015.1.4            | 2015.1.4-1             |
 | openjdk-8-jre-headless        | 8u45-b14-1~14.04    | -                      |
 | java-1.8.0-openjdk-headless   | -                   | 1.8.0.65-2.b17.el7_1   |
