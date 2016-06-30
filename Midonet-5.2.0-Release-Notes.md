@@ -51,6 +51,9 @@ In MidoNet 5.1, we introduced router peering allowing to peer routers in differe
 ### VLAN-based Layer 2 Gateway
 This release introduces an extension to Neutron that lets you extend a Neutron network into the physical network by mapping a VLAN ID to a network.
 
+### FWaaS logging
+It is now possible to log the FW actions (DROPs…); these logs are in particular useful for debugging and audit purposes. They can be collected in standard logging or analytics tools.
+
 ### VPNaaS Improvements
 MidoNet 5.1 supports VPNaaS, this new versions introduces improvements to the VPNaaS and in particular clever scheduling of the VPN service for better redundancy and planned maintenances.
 
