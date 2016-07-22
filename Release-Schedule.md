@@ -14,6 +14,7 @@
 | version 5.0.2   |  | [[Released|Midonet-5.0.2-Release-Notes]] | April 18, 2016 |
 | version 5.1.1   |  | [[Under Development|Midonet-5.1.1-Release-Notes]] | June 15, 2016 |
 | version 5.2.0   | Current stable release | [[Released|Midonet-5.2.0-Release-Notes]] | June 30, 2016 |
+| version 5.0.3   |  | [[Under Development|Midonet-5.0.3-Release-Notes]] | July, 2016 |
 
 See also the MidoNet [[release cycle]].
 
