@@ -21,12 +21,12 @@ URL of the repositories:
 
 | Package                       | Version (Ubuntu)    | Version (Red Hat)      |
 |:------------------------------|:--------------------|:-----------------------|
-| python-midonetclient          | 5.0.2               | 5.0.2-1.0              |
+| python-midonetclient          | 5.0.3               | 5.0.3-1.0              |
 | quagga                        | 0.99.23.1-0midokura | 0.99.23-0.el7.midokura |
 | zkdump                        | 1.05                | 1.05-1                 |
 | zookeeper                     | 3.4.5+dfsg-1        | 3.4.5-1                |
-| midolman                      | 5.0.2               | 5.0.2-1.0              |
-| midonet-cluster               | 5.0.2               | 5.0.2-1.0              |
+| midolman                      | 5.0.3               | 5.0.3-1.0              |
+| midonet-cluster               | 5.0.3               | 5.0.3-1.0              |
 | python-neutron-plugin-midonet | 2015.1.4-1          | 2015.1.4-1             |
 | openjdk-8-jre-headless        | 8u45-b14-1~14.04    | -                      |
 | java-1.8.0-openjdk-headless   | -                   | 1.8.0.65-2.b17.el7_1   |
@@ -51,7 +51,7 @@ MidoNet now supports Keystone V3, see [GerritHub](https://review.gerrithub.io/#/
 See the [list of open bugs](https://midonet.atlassian.net/browse/MNA-1152?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20(%22In%20Progress%22%2C%20Reopened%2C%20Proposed%2C%20Blocked%2C%20%22User%20Verification%22%2C%20%22Waiting%20For%20Reporter%22)%20AND%20affectedVersion%20in%20(5.0.0%2C%205.0.1%2C%205.0.2%2C%205.0.3)) in Jira.
 
 ## Fixed issues
-See the [list of fixed bugs](https://midonet.atlassian.net/browse/MNA-1149?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20(Resolved%2C%20Closed)%20AND%20fixVersion%20%3D%205.0.3) in Jira.
+See the [list of fixed bugs](https://midonet.atlassian.net/browse/MNA-1149?jql=project%20%3D%20MNA%20AND%20issuetype%20%3D%20Bug%20AND%20status%20in%20(Resolved%2C%20Closed)%20AND%20fixVersion%20%3D%205.0.3%20AND%20labels%3Drelease-notes) in Jira.
 
 ## Milestones
 | Date               | Milestone      |
