@@ -159,7 +159,7 @@ For the commit itself, follow the rules below:
 ### Java and Scala
 The MidoNet coding standards are based on Google's
 
-https://google-styleguide.googlecode.com/svn/trunk/javaguide.html
+https://google.github.io/styleguide/javaguide.html
 
 We introduce the following modifications:
 
