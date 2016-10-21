@@ -27,7 +27,7 @@ Create a file named `local.conf` in the `devstack` directory with the following 
 ```bash
   #!/usr/bin/env bash
 
-  [[localrc|local]]
+  [[local|localrc]]
 
   # Specify Neutron plugin to use
   Q_PLUGIN=midonet
