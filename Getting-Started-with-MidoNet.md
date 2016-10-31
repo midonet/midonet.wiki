@@ -8,7 +8,7 @@ MidoNet Quickstart enables you to start an all-in-one node OpenStack + MidoNet e
 
 Use the following command on a 64-bit Ubuntu 14.04 environment to run the MidoNet Quickstart:
 `
-$ curl -sL quickstart.midonet.org | sudo bash
+$ curl -sL https://quickstart.midonet.org | sudo bash
 `
 This command will install MidoNet with OpenStack. Once finished, you will be told how to log into Horizon.
 
