@@ -9,7 +9,7 @@ MidoNet integrates with OpenStack's Neutron.  As of the Juno release, the follow
 * Agent/Agent Scheduler (DHCP agent only, used for Metadata Service)
 * Extra DHCP Options
 * Quotas
-* [[LBaaS (Load Balancer as a Service)|LBaaS]]
+* LBaaS (Load Balancer as a Service)
 * [[Docker with OpenStack|Docker]]
 * Subnet Allocation
 
