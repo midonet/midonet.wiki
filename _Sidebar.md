@@ -16,7 +16,6 @@
 * [[Governance]]
 * [[Meetings]]
 * [[OpenStack]]
-  * [[LBaaS|lbaas]]
 * [[Install MidoNet]]
   * [[Devstack]]
   * [[OpenStack All in One|OpenStack All in One]]
