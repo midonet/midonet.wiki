@@ -1,0 +1,1 @@
+For release notes, please refer to [midokura.com Release Notes](http://docs.midokura.com/docs/v5.0/en/release-notes/content/index.html).
